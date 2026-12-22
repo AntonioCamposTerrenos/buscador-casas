@@ -1,0 +1,47 @@
+criterios:
+  precio_max: 180000
+  parcela_min_m2: 1500        # ajusta a tu idea de "terreno generoso"
+  # Filtro por municipio (sustitúyelo por los que queden a <1h20 de tu casa)
+  municipios:
+    - cartagena
+    - fuente álamo
+    - torre-pacheco
+    - san javier
+    - mazarrón
+    - la unión
+    - pozo estrecho
+    - balsicas
+    - roldán
+    - sucina
+    - corvera
+    # Zonas frescas (Sierra Espuña y entorno), estimadas a <1h20 desde Cartagena
+    - totana
+    - alhama
+    - aledo
+    - pliego
+    - mula
+    - librilla
+    - albudeite
+    - campos del río
+    - ricote
+    - bullas          # límite, ~1h20-1h25
+    # Radio ampliado (~1h30-2h desde Cartagena), noroeste de la región:
+    - cehegín
+    - calasparra
+    - caravaca
+    - moratalla
+  excluir: [adosado, pareado, apartamento, piso, ático, dúplex, nuda propiedad, ocupada, ocupado, alquiler, solar, parcela urbana]
+
+# Fuente 1 (recomendada): alertas por email de los portales -> buzón dedicado
+correo:
+  servidor: imap.gmail.com
+  remitentes: [idealista, fotocasa, habitaclia, pisos.com, milanuncios]
+  patrones_enlace: [idealista.com/inmueble, fotocasa.es, habitaclia.com, pisos.com, milanuncios.com]
+
+# Fuente 2 (opcional): páginas de resultados leídas con navegador.
+# Los selectores CSS hay que ajustarlos a cada web (cambian con el tiempo).
+webs: []
+#  - nombre: ejemplo
+#    url: "https://www.ejemplo.es/casas-campo-murcia"
+#    item: "article"
+#    enlace: "a"
