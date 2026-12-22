@@ -1,0 +1,43 @@
+name: Buscador de casas
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # cada 3 horas (hora UTC)
+  workflow_dispatch:          # permite lanzarlo a mano desde la pestaña Actions
+
+permissions:
+  contents: write             # necesario para guardar vistos.db en el repositorio
+
+concurrency:
+  group: buscador
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Buscar casas
+        run: python buscador.py
+        env:
+          IMAP_USER: ${{ secrets.IMAP_USER }}
+          IMAP_PASS: ${{ secrets.IMAP_PASS }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+
+      - name: Guardar anuncios ya vistos
+        run: |
+          git config user.name "buscador-bot"
+          git config user.email "buscador-bot@users.noreply.github.com"
+          git add vistos.db anuncios.json
+          git diff --cached --quiet || (git commit -m "Actualizar anuncios [skip ci]" && git push)
