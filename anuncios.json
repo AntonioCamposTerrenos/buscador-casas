@@ -648,5 +648,85 @@
   "piscina": false,
   "cumple": false,
   "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-23T10:03",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113366433/",
+  "resumen": "Finca rústica en Vía, 6, Sierra de Carrascoy, Alhama de Murcia",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/71/a7/c1/1502736386.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": "alhama",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T10:03",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/albujon/191493418/d",
+  "resumen": "160.000 € casa-chalet · Calle La Aljorra, Cartagena 3 habs · 200 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 160000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T10:03",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/parking/191553543/d",
+  "resumen": "161.000 € casa-chalet · DEL ABANICO 2B, Cartagena 3 habs · 92 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 161000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T10:03",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/casco-antiguo/191493410/d",
+  "resumen": "52.000 € casa-chalet · Calle San Gines- Virgen de la Caridad- Cartagena, Cartagena 3 habs · 172 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 52000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T10:03",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/albujon/191493425/d",
+  "resumen": "78.000 € casa-chalet · Calle La Aljorra, Cartagena 3 habs · 1900 m² Ver anuncio",
+  "imagenes": [],
+  "precio": 78000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T10:03",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/albujon/191493395/d",
+  "resumen": "108.000 € casa-chalet · Calle La Aljorra, Cartagena 3 habs · 140 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 108000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
