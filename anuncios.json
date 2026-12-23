@@ -871,5 +871,57 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T18:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/totana/totana/191698332/d",
+  "resumen": "168.000 € casa-chalet · Calle Alferez Crespo 6, Totana 6 habs · 251 m² · 4 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 168000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T18:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/roldan/191698610/d",
+  "resumen": "135.000 € casa-chalet · Calle Murillo 8, Torre-Pacheco 2 habs · 72 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 135000,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T18:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/mazarron-casco-urbano/191698339/d",
+  "resumen": "87.000 € casa-chalet · Calle Calvario 3, Mazarrón 3 habs · 82 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 87000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T18:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/nueva-cartagena/191698578/d",
+  "resumen": "87.000 € casa-chalet · Calle Turquesa-Ur Mediterraneo 2, Cartagena 3 habs · 83 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 87000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
