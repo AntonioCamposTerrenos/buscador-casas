@@ -21,7 +21,8 @@ DB.execute("CREATE TABLE IF NOT EXISTS vistos (url TEXT PRIMARY KEY, fecha TEXT 
 RUTA_JSON = "anuncios.json"
 MAX_REGISTROS = 2000
 
-PRECIO = re.compile(r"(\d{1,3}(?:\.\d{3})+)\s*€")
+# Acepta "95.000 €", "95.000€", "95000 €", "95.000 euros" y "€ 95.000"
+PRECIO = re.compile(r"(\d{1,3}(?:\.\d{3})+|\d{4,7})\s*(?:€|euros?\b)|€\s*(\d{1,3}(?:\.\d{3})+|\d{4,7})", re.I)
 TERRENO = [
     re.compile(r"(?:parcela|terreno|finca)[^\d]{0,15}(\d[\d.]*)\s*m", re.I),
     re.compile(r"(\d[\d.]*)\s*m²?\s*(?:de\s*)?(?:parcela|terreno|finca)", re.I),
@@ -57,11 +58,22 @@ def anuncios_de_html(html, fuente, patrones, out):
     for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
         if not any(p in a["href"] for p in patrones):
             continue
-        bloque = a
-        for _ in range(3):
-            bloque = bloque.parent or bloque
-        texto = bloque.get_text(" ", strip=True)
         clave = a["href"].split("?")[0]
+        bloque = a
+        # Sube por la tarjeta: mínimo 3 niveles; sigue (hasta 24, los correos anidan muchas tablas) mientras no aparezca el precio
+        # y el nivel superior no contenga enlaces de OTROS anuncios.
+        for nivel in range(24):
+            if nivel >= 3 and PRECIO.search(bloque.get_text(" ", strip=True)):
+                break
+            padre = bloque.parent
+            if padre is None or padre.name in ("body", "html", "[document]"):
+                break
+            otros = {x["href"].split("?")[0] for x in padre.find_all("a", href=True)
+                     if any(p in x["href"] for p in patrones)}
+            if otros - {clave}:
+                break
+            bloque = padre
+        texto = bloque.get_text(" ", strip=True)
         e = out.setdefault(clave, {"fuente": fuente, "url": a["href"], "texto": texto, "imagenes": []})
         if len(texto) > len(e["texto"]):
             e["texto"] = texto
@@ -120,7 +132,7 @@ def evaluar(a):
     f = CFG["criterios"]
     t = a["texto"].lower()
     m = PRECIO.search(a["texto"])
-    precio = num(m.group(1)) if m else None
+    precio = num(m.group(1) or m.group(2)) if m else None
     terreno = None
     for r in TERRENO:
         m = r.search(a["texto"])
