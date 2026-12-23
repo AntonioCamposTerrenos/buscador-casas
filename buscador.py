@@ -32,6 +32,45 @@ def num(s):
     return int(s.replace(".", ""))
 
 
+MALAS = ("logo", "icon", "pixel", "track", "spacer", "facebook", "twitter", "instagram",
+         "linkedin", "badge", "appstore", "googleplay", "beacon", "/open", "banner")
+
+
+def imagen_valida(img):
+    """Devuelve la URL de la foto si parece una foto de anuncio (no logo ni píxel de seguimiento)."""
+    src = (img.get("src") or img.get("data-src") or "").strip()
+    if not src.startswith("https://"):
+        return None
+    if any(m in src.lower() for m in MALAS) or "logo" in (img.get("alt") or "").lower():
+        return None
+    for k in ("width", "height"):
+        v = re.sub(r"\D", "", img.get(k) or "")
+        if v and int(v) < 60:
+            return None
+    if re.search(r"(width|height)\s*:\s*[0-5]?\d\s*px", img.get("style") or "", re.I):
+        return None
+    return src
+
+
+def anuncios_de_html(html, fuente, patrones, out):
+    """Extrae anuncios (enlace, texto, hasta 3 fotos) de un correo HTML. Junta los enlaces repetidos."""
+    for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
+        if not any(p in a["href"] for p in patrones):
+            continue
+        bloque = a
+        for _ in range(3):
+            bloque = bloque.parent or bloque
+        texto = bloque.get_text(" ", strip=True)
+        clave = a["href"].split("?")[0]
+        e = out.setdefault(clave, {"fuente": fuente, "url": a["href"], "texto": texto, "imagenes": []})
+        if len(texto) > len(e["texto"]):
+            e["texto"] = texto
+        for img in [*a.find_all("img"), *bloque.find_all("img")]:
+            s = imagen_valida(img)
+            if s and s not in e["imagenes"] and len(e["imagenes"]) < 3:
+                e["imagenes"].append(s)
+
+
 def desde_correo():
     c = CFG["correo"]
     M = imaplib.IMAP4_SSL(c["servidor"])
@@ -39,7 +78,7 @@ def desde_correo():
     M.select("INBOX")
     desde = (date.today() - timedelta(days=3)).strftime("%d-%b-%Y")
     _, ids = M.search(None, "SINCE", desde)
-    out = []
+    out = {}
     for i in ids[0].split():
         _, data = M.fetch(i, "(BODY.PEEK[])")
         msg = email.message_from_bytes(data[0][1])
@@ -49,15 +88,9 @@ def desde_correo():
             if parte.get_content_type() != "text/html":
                 continue
             html = parte.get_payload(decode=True).decode(parte.get_content_charset() or "utf-8", "ignore")
-            for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
-                if not any(p in a["href"] for p in c["patrones_enlace"]):
-                    continue
-                bloque = a
-                for _ in range(3):
-                    bloque = bloque.parent or bloque
-                out.append({"fuente": msg.get("From", "correo"), "url": a["href"], "texto": bloque.get_text(" ", strip=True)})
+            anuncios_de_html(html, msg.get("From", "correo"), c["patrones_enlace"], out)
     M.logout()
-    return out
+    return list(out.values())
 
 
 def desde_web():
@@ -121,11 +154,17 @@ def avisar(a):
         f"{a['terreno'] or '?'} m² terreno\n{a['texto'][:200]}\n{a['url']}"
     )
     if os.environ.get("TG_TOKEN"):
-        requests.post(
-            f"https://api.telegram.org/bot{os.environ['TG_TOKEN']}/sendMessage",
-            data={"chat_id": os.environ["TG_CHAT"], "text": txt},
-            timeout=20,
-        )
+        api = f"https://api.telegram.org/bot{os.environ['TG_TOKEN']}"
+        enviado = False
+        if a.get("imagenes"):
+            try:
+                r = requests.post(api + "/sendPhoto", timeout=30,
+                                  data={"chat_id": os.environ["TG_CHAT"], "photo": a["imagenes"][0], "caption": txt[:1000]})
+                enviado = r.ok
+            except requests.RequestException:
+                enviado = False
+        if not enviado:
+            requests.post(api + "/sendMessage", data={"chat_id": os.environ["TG_CHAT"], "text": txt}, timeout=20)
     else:
         print(txt, "\n")
 
@@ -159,6 +198,7 @@ def main():
             "fuente": r["fuente"],
             "url": clave,
             "resumen": r["texto"][:300],
+            "imagenes": r.get("imagenes", []),
             "precio": r["precio"],
             "terreno_m2": r["terreno"],
             "municipio": r["municipio"],
