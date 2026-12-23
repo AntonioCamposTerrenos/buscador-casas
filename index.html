@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#1f6feb">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Casas">
 <title>Casas de campo</title>
 <style>
 :root{--bg:#f4f5f7;--card:#fff;--tx:#1c1f23;--mut:#6b7280;--bd:#e3e5e8;--ac:#1f6feb;--okt:#1a7f37;--okb:#dcfce7;--not:#b42318;--nob:#fee4e2;--pb:#e8f0fe}
@@ -182,6 +188,8 @@ fetch('anuncios.json', { cache: 'no-store' })
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(iniciar)
   .catch(() => { $('actualizado').textContent = 'Sin datos cargados'; $('aviso').hidden = false; });
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
 </body>
 </html>
