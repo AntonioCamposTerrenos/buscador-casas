@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f6feb">
+<title>Casas de campo</title>
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--tx:#1c1f23;--mut:#6b7280;--bd:#e3e5e8;--ac:#1f6feb;--okt:#1a7f37;--okb:#dcfce7;--not:#b42318;--nob:#fee4e2;--pb:#e8f0fe}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--card:#1c2025;--tx:#e8eaed;--mut:#9aa3ad;--bd:#2c3238;--ac:#6ea8fe;--okt:#6ee7a1;--okb:#12361f;--not:#ff9b8f;--nob:#401714;--pb:#1d2a44}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header{padding:16px 14px 8px;max-width:760px;margin:0 auto}
+h1{font-size:1.3rem;margin:0 0 4px}
+.sub{color:var(--mut);font-size:.85rem}
+.stats{display:flex;gap:8px;margin:12px 0}
+.stat{flex:1;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px;text-align:center}
+.stat b{display:block;font-size:1.3rem}
+.stat span{font-size:.75rem;color:var(--mut)}
+.filtros{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+select,button,.btn{font:inherit}
+select{width:100%;padding:9px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx)}
+label.chk{display:flex;align-items:center;gap:6px;font-size:.9rem;padding:9px;background:var(--card);border:1px solid var(--bd);border-radius:10px}
+main{max-width:760px;margin:0 auto;padding:6px 14px 40px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:10px 0}
+.card.desc{opacity:.75}
+.fila{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.precio{font-size:1.25rem;font-weight:700}
+.badge{font-size:.72rem;padding:3px 8px;border-radius:999px;background:var(--pb);color:var(--ac);white-space:nowrap}
+.badge.no{background:var(--nob);color:var(--not)}
+.badge.ok{background:var(--okb);color:var(--okt)}
+.meta{color:var(--mut);font-size:.88rem;margin:6px 0}
+.res{font-size:.88rem;margin:6px 0 10px;overflow-wrap:anywhere}
+.acc{display:flex;gap:8px;margin-top:10px}
+.btn,.acc button{padding:9px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);text-decoration:none;cursor:pointer;font-size:.9rem}
+.btn{background:var(--ac);color:#fff;border-color:var(--ac);flex:1;text-align:center}
+.vacio,.aviso{background:var(--card);border:1px dashed var(--bd);border-radius:12px;padding:18px;text-align:center;color:var(--mut);margin:14px 0}
+.aviso input{margin-top:10px;max-width:100%}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <h1>🏡 Casas de campo</h1>
+  <div class="sub" id="actualizado">Cargando…</div>
+  <div class="stats">
+    <div class="stat"><b id="sTotal">0</b><span>analizados</span></div>
+    <div class="stat"><b id="sCumplen">0</b><span>cumplen</span></div>
+    <div class="stat"><b id="sNuevos">0</b><span>últimas 24 h</span></div>
+  </div>
+  <div class="filtros">
+    <select id="fMostrar" aria-label="Mostrar">
+      <option value="cumplen">Cumplen criterios</option>
+      <option value="favoritos">Favoritos</option>
+      <option value="todos">Todos</option>
+      <option value="descartados">Descartados por filtro</option>
+      <option value="ocultos">Ocultos por mí</option>
+    </select>
+    <select id="fOrden" aria-label="Ordenar">
+      <option value="fecha">Más recientes</option>
+      <option value="precioAsc">Precio: menor a mayor</option>
+      <option value="precioDesc">Precio: mayor a menor</option>
+      <option value="terreno">Más terreno</option>
+    </select>
+    <select id="fPortal" aria-label="Portal"><option value="">Todos los portales</option></select>
+    <select id="fMuni" aria-label="Municipio"><option value="">Todos los municipios</option></select>
+    <label class="chk"><input type="checkbox" id="fPiscina"> Solo con piscina</label>
+  </div>
+</header>
+<main>
+  <div class="aviso" id="aviso" hidden>
+    No se ha podido cargar <b>anuncios.json</b> automáticamente.<br>
+    Puedes cargarlo a mano desde tu dispositivo:<br>
+    <input type="file" id="fichero" accept=".json,application/json">
+  </div>
+  <div id="lista"></div>
+</main>
+<script>
+const LS = 'casas-estado-v1';
+const PORTALES = ['idealista', 'fotocasa', 'habitaclia', 'pisos.com', 'milanuncios'];
+let datos = [];
+let estado = {};
+try { estado = JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { estado = {}; }
+const $ = id => document.getElementById(id);
+
+function guardarEstado() { try { localStorage.setItem(LS, JSON.stringify(estado)); } catch (e) {} }
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function portal(a) {
+  const t = ((a.url || '') + ' ' + (a.fuente || '')).toLowerCase();
+  const p = PORTALES.find(x => t.includes(x));
+  return p ? p.charAt(0).toUpperCase() + p.slice(1) : 'Otro';
+}
+function muni(a) {
+  return a.municipio ? a.municipio.replace(/(^|[\s-])(\S)/g, (m, s, c) => s + c.toUpperCase()) : 'Municipio ?';
+}
+function eur(n) { return n == null ? 'Precio ?' : n.toLocaleString('es-ES') + ' €'; }
+function hace(iso) {
+  const ms = Date.now() - new Date(iso).getTime();
+  if (isNaN(ms)) return '';
+  const h = Math.floor(ms / 3600000);
+  if (h < 1) return 'hace minutos';
+  if (h < 24) return 'hace ' + h + ' h';
+  return 'hace ' + Math.floor(h / 24) + ' d';
+}
+function urlSegura(u) { return /^https?:\/\//i.test(u || '') ? u : '#'; }
+
+function iniciar(lista) {
+  datos = Array.isArray(lista) ? lista : [];
+  $('aviso').hidden = true;
+  const portales = [...new Set(datos.map(portal))].sort();
+  const munis = [...new Set(datos.map(a => a.municipio).filter(Boolean))].sort();
+  $('fPortal').innerHTML = '<option value="">Todos los portales</option>' + portales.map(p => `<option>${esc(p)}</option>`).join('');
+  $('fMuni').innerHTML = '<option value="">Todos los municipios</option>' + munis.map(m => `<option value="${esc(m)}">${esc(muni({municipio: m}))}</option>`).join('');
+  const dia = Date.now() - 86400000;
+  $('sTotal').textContent = datos.length;
+  $('sCumplen').textContent = datos.filter(a => a.cumple).length;
+  $('sNuevos').textContent = datos.filter(a => a.cumple && new Date(a.fecha).getTime() > dia).length;
+  const ultima = datos.map(a => a.fecha).sort().pop();
+  $('actualizado').textContent = ultima ? 'Último anuncio registrado: ' + hace(ultima) : 'Aún no hay anuncios registrados';
+  pintar();
+}
+
+function pintar() {
+  const modo = $('fMostrar').value, pf = $('fPortal').value, mf = $('fMuni').value, pis = $('fPiscina').checked;
+  let l = datos.filter(a => {
+    const e = estado[a.url];
+    if (modo === 'ocultos') { if (e !== 'oculto') return false; }
+    else if (e === 'oculto') return false;
+    if (modo === 'cumplen' && !a.cumple) return false;
+    if (modo === 'descartados' && a.cumple) return false;
+    if (modo === 'favoritos' && e !== 'fav') return false;
+    if (pf && portal(a) !== pf) return false;
+    if (mf && a.municipio !== mf) return false;
+    if (pis && !a.piscina) return false;
+    return true;
+  });
+  const o = $('fOrden').value;
+  l.sort((a, b) => {
+    if (o === 'precioAsc') return (a.precio ?? 1e12) - (b.precio ?? 1e12);
+    if (o === 'precioDesc') return (b.precio ?? -1) - (a.precio ?? -1);
+    if (o === 'terreno') return (b.terreno_m2 ?? -1) - (a.terreno_m2 ?? -1);
+    return String(b.fecha).localeCompare(String(a.fecha));
+  });
+  $('lista').innerHTML = l.length ? l.map(tarjeta).join('') : '<div class="vacio">No hay anuncios con estos filtros.</div>';
+}
+
+function tarjeta(a) {
+  const e = estado[a.url];
+  const terreno = a.terreno_m2 != null ? a.terreno_m2.toLocaleString('es-ES') + ' m² terreno' : 'terreno sin datos';
+  return `<article class="card ${a.cumple ? '' : 'desc'}">
+    <div class="fila"><span class="precio">${esc(eur(a.precio))}</span><span class="badge">${esc(portal(a))}</span></div>
+    <div class="meta">${esc(muni(a))} · ${esc(terreno)}${a.piscina ? ' · 🏊 piscina' : ''} · ${esc(hace(a.fecha))}</div>
+    <p class="res">${esc(a.resumen)}</p>
+    ${a.cumple ? '<span class="badge ok">Cumple criterios</span>' : `<span class="badge no">Descartado: ${esc(a.motivo_descarte)}</span>`}
+    <div class="acc">
+      <a class="btn" href="${esc(urlSegura(a.url))}" target="_blank" rel="noopener">Ver anuncio</a>
+      <button data-u="${esc(a.url)}" data-a="fav" aria-label="Favorito">${e === 'fav' ? '★' : '☆'}</button>
+      <button data-u="${esc(a.url)}" data-a="oculto">${e === 'oculto' ? 'Mostrar' : 'Ocultar'}</button>
+    </div>
+  </article>`;
+}
+
+$('lista').addEventListener('click', ev => {
+  const b = ev.target.closest('button[data-u]');
+  if (!b) return;
+  const u = b.dataset.u, acc = b.dataset.a;
+  estado[u] = estado[u] === acc ? undefined : acc;
+  if (!estado[u]) delete estado[u];
+  guardarEstado();
+  pintar();
+});
+['fMostrar', 'fOrden', 'fPortal', 'fMuni', 'fPiscina'].forEach(id => $(id).addEventListener('change', pintar));
+$('fichero').addEventListener('change', ev => {
+  const f = ev.target.files[0];
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = () => { try { iniciar(JSON.parse(r.result)); } catch (e) { alert('El fichero no es un JSON válido.'); } };
+  r.readAsText(f);
+});
+
+fetch('anuncios.json', { cache: 'no-store' })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(iniciar)
+  .catch(() => { $('actualizado').textContent = 'Sin datos cargados'; $('aviso').hidden = false; });
+</script>
+</body>
+</html>
