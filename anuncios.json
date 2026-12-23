@@ -514,5 +514,139 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T07:20",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/hab_usuarios/bajaAlerta.asp",
+  "resumen": "Con motivo de la entrada en vigor de la Ley 34/2002, del 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico, te informamos que puedes revocar en cualquier momento, de forma sencilla y gratuita, el consentimiento para la recepción de mensajes de habitaclia Puedes dar",
+  "imagenes": [],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": "mula",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-23T07:20",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/hab_inmuebles/editAlerta.asp",
+  "resumen": "Puedes modificar tu alerta , o si lo prefieres, puedes dejar de recibir",
+  "imagenes": [],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "municipio fuera de zona"
+ },
+ {
+  "fecha": "2026-12-23T07:20",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/",
+  "resumen": "Hola, esta es tu primera alerta de la búsqueda comprar torres, chalets en Yecla, (Altiplano) de hasta 180.000&euro; y desde 3 hab.",
+  "imagenes": [],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "municipio fuera de zona"
+ },
+ {
+  "fecha": "2026-12-23T07:20",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i60102000012279/28441443/express28441443202612230812077370/alertas/email/lo-35/20261223-e_modprecio_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/60102-12279/_31a9f5ff-75fc-46ed-b9bb-a00fdbec140b.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "municipio fuera de zona"
+ },
+ {
+  "fecha": "2026-12-23T07:20",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i60102000012279/28441443/express28441443202612230812077370/alertas/email/lo-35/20261223-e_modprecio_gmail-com_titulo.htm",
+  "resumen": "69.020 € Chalet en Yecla Chalet  121 m  4 hab. en Yecla  Ocupado 121m 2 | 4 hab. El inmueble se encuentra actualmente ocupado. La venta es sin posesión y no s...",
+  "imagenes": [],
+  "precio": 69020,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-23T07:20",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i60102000012279/28441443/express28441443202612230812077370/alertas/email/lo-35/20261223-e_modprecio_gmail-com_titulo.htm&utm_term=favorito_alerta",
+  "resumen": "Ha bajado 4.871 €",
+  "imagenes": [],
+  "precio": 4871,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "municipio fuera de zona"
+ },
+ {
+  "fecha": "2026-12-23T07:20",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/p11147004594011/28441443/express28441443202612230812077370/alertas/email/lo-38/20261223-e_ondestacada_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/11147-4594011/_eeab39c2-b74d-43ec-939b-16ec4b6488c3.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "municipio fuera de zona"
+ },
+ {
+  "fecha": "2026-12-23T07:20",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/p11147004594011/28441443/express28441443202612230812077370/alertas/email/lo-38/20261223-e_ondestacada_gmail-com_titulo.htm",
+  "resumen": "desde 235.000 € Águilas Promoción de obra nueva en La Florida: Tu nuevo hogar en la mejor zona de Águilas.\r\n\r\nEXCLUSIVA OBRA NUEVA EN LA FLORIDA, ÁGUILAS | FASE I ...",
+  "imagenes": [],
+  "precio": 235000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "municipio fuera de zona"
+ },
+ {
+  "fecha": "2026-12-23T07:20",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/hab_inmuebles/redirectAlerta.asp",
+  "resumen": "Ver más anuncios",
+  "imagenes": [],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "municipio fuera de zona"
+ },
+ {
+  "fecha": "2026-12-23T07:20",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/hab_usuarios/loginUsuario.asp",
+  "resumen": "Con motivo de la entrada en vigor de la Ley 34/2002, del 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico, te informamos que puedes revocar en cualquier momento, de forma sencilla y gratuita, el consentimiento para la recepción de mensajes de habitaclia Puedes dar",
+  "imagenes": [],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": "mula",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
  }
 ]
