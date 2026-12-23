@@ -936,5 +936,20 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T21:45",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/96280761/",
+  "resumen": "Hola, Antonio Campos Terrenos, El precio de este anuncio ha bajado de 125.000 € a 117.800 € Ver 24 fotos Casa o chalet independiente en Caravaca de la Cruz 125.000€ ↓6% 117.800 € 962 €/m² 4 hab.     130 m² ¡Atención amantes de la tranquilidad y la belleza natural! \r\n\r\nEn Benablón, a tan solo un susp",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/c2/1e/62/1129911177.jpg"
+  ],
+  "precio": 125000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
