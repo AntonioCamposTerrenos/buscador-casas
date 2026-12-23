@@ -923,5 +923,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T20:49",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/caravaca-de-la-cruz/trastero-patio-amueblado/191674265/d",
+  "resumen": "37.000 € casa-chalet , Caravaca de la Cruz 3 habs · 102 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 37000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
