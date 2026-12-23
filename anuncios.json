@@ -951,5 +951,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T22:46",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/moratalla/aire-acondicionado-terraza-amueblado/191562490/d",
+  "resumen": "120.000 € finca rústica , Moratalla 4 habs · 207 m² · 4 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 120000,
+  "terreno_m2": null,
+  "municipio": "moratalla",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
