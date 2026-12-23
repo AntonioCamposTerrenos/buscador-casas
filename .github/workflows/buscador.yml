@@ -2,7 +2,7 @@ name: Buscador de casas
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # cada 3 horas (hora UTC)
+    - cron: "17 * * * *"   # cada 3 horas (hora UTC)
   workflow_dispatch:          # permite lanzarlo a mano desde la pestaña Actions
 
 permissions:
