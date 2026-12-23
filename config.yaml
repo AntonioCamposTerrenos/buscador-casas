@@ -1,7 +1,7 @@
 criterios:
   precio_max: 180000
-  parcela_min_m2: 1500        # ajusta a tu idea de "terreno generoso"
-  # Filtro por municipio (sustitúyelo por los que queden a <1h20 de tu casa)
+  # La zona y la parcela NO descartan nada: la zona la controlan tus alertas en los portales.
+  # Esta lista solo sirve para mostrar el municipio en la app cuando aparece en el texto del anuncio.
   municipios:
     - cartagena
     - fuente álamo

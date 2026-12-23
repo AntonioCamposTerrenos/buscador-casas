@@ -131,12 +131,8 @@ def evaluar(a):
     motivo = None
     if any(x in t for x in f["excluir"]):
         motivo = "palabra excluida"
-    elif not municipio:
-        motivo = "municipio fuera de zona"
     elif precio and precio > f["precio_max"]:
         motivo = "precio superior al máximo"
-    elif terreno is not None and terreno < f["parcela_min_m2"]:
-        motivo = "parcela pequeña"
     return {
         **a,
         "precio": precio,
