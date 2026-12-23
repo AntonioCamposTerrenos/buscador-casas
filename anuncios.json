@@ -741,5 +741,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T14:59",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/parking-terraza-trastero-patio-amueblado/191610598/d",
+  "resumen": "109.000 € casa-chalet , Mazarrón 4 habs · 210 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 109000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T14:59",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/jardin-patio/191671149/d",
+  "resumen": "140.000 € casa-chalet , Mazarrón 3 habs · 175 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 140000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
