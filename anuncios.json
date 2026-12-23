@@ -728,5 +728,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-23T11:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/parking/191668710/d",
+  "resumen": "142.000 € casa-chalet , Cartagena 1 hab · 80 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 142000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
