@@ -59,12 +59,12 @@ def anuncios_de_html(html, fuente, patrones, out):
         if not any(p in a["href"] for p in patrones):
             continue
         clave = a["href"].split("?")[0]
-        bloque = a
-        # Sube por la tarjeta: mínimo 3 niveles; sigue (hasta 24, los correos anidan muchas tablas) mientras no aparezca el precio
-        # y el nivel superior no contenga enlaces de OTROS anuncios.
+        # Sube por la tarjeta del anuncio (hasta 24 niveles: los correos anidan muchas tablas)
+        # sin entrar en un nivel que contenga enlaces de OTROS anuncios.
+        bloque, bloque_texto, nivel = a, None, 0
         for nivel in range(24):
-            if nivel >= 3 and PRECIO.search(bloque.get_text(" ", strip=True)):
-                break
+            if bloque_texto is None and nivel >= 3 and PRECIO.search(bloque.get_text(" ", strip=True)):
+                bloque_texto = bloque          # el trozo más pequeño que ya incluye el precio
             padre = bloque.parent
             if padre is None or padre.name in ("body", "html", "[document]"):
                 break
@@ -73,14 +73,18 @@ def anuncios_de_html(html, fuente, patrones, out):
             if otros - {clave}:
                 break
             bloque = padre
-        texto = bloque.get_text(" ", strip=True)
+        if bloque_texto is None and PRECIO.search(bloque.get_text(" ", strip=True)):
+            bloque_texto = bloque
+        texto = (bloque_texto or bloque).get_text(" ", strip=True)
         e = out.setdefault(clave, {"fuente": fuente, "url": a["href"], "texto": texto, "imagenes": []})
         if len(texto) > len(e["texto"]):
             e["texto"] = texto
-        for img in [*a.find_all("img"), *bloque.find_all("img")]:
-            s = imagen_valida(img)
-            if s and s not in e["imagenes"] and len(e["imagenes"]) < 3:
-                e["imagenes"].append(s)
+        # Fotos: primero las del enlace y del bloque del texto, después las de toda la tarjeta
+        # (en Fotocasa la foto va ENCIMA del precio, en un bloque aparte).
+        for img in [*a.find_all("img"), *(bloque_texto or a).find_all("img"), *bloque.find_all("img")]:
+            s_img = imagen_valida(img)
+            if s_img and s_img not in e["imagenes"] and len(e["imagenes"]) < 3:
+                e["imagenes"].append(s_img)
 
 
 def desde_correo():
