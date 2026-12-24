@@ -1790,5 +1790,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T14:05",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/aire-acondicionado-parking-terraza-amueblado/190759895/d",
+  "resumen": "BAJADA DE PRECIO -6% 159.900 € 170.000 € casa-chalet · Plaza Emperador 5, Cartagena 2 habs · 120 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 159900,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T14:05",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/mazarron-casco-urbano/191679487/d",
+  "resumen": "117.000 € casa-chalet , Mazarrón 180 m² Ver anuncio",
+  "imagenes": [],
+  "precio": 117000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
