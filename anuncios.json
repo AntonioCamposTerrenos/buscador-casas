@@ -1870,5 +1870,44 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T19:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/terraza-patio-no-amueblado/191682521/d",
+  "resumen": "85.000 € casa-chalet · Avenida de España 77, Cartagena 4 habs · 135 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 85000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T19:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mula/parking-terraza-no-amueblado/191539477/d",
+  "resumen": "130.000 € casa-chalet · PARRAS, Mula 192 m² Ver anuncio",
+  "imagenes": [],
+  "precio": 130000,
+  "terreno_m2": null,
+  "municipio": "mula",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T19:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/caravaca-de-la-cruz/caravaca-de-la-cruz/191682551/d",
+  "resumen": "26.500 € casa-chalet · Avenida Villaricos, Caravaca de la Cruz 2 habs · 48 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 26500,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
