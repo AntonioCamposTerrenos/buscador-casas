@@ -1234,5 +1234,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T07:11",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/santa-lucia/191502215/d",
+  "resumen": "39.000 € casa-chalet · C/ Chocolatero, Cartagena 3 habs · 65 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 39000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
