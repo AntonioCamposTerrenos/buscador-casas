@@ -1831,5 +1831,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T17:47",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/aire-acondicionado-calefaccion-parking-jardin-terraza-trastero-amueblado-piscina/191621987/d",
+  "resumen": "159.500 € casa-chalet , Cartagena 2 habs · 51 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 159500,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
