@@ -1909,5 +1909,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T21:44",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/parking/191574197/d",
+  "resumen": "100.000 € casa-chalet · Calle VASCO QUIROGA (FERRO) 12, Torre-Pacheco 4 habs · 192 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 100000,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T21:44",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/amueblado/191574253/d",
+  "resumen": "170.000 € casa-chalet , Cartagena 3 habs · 120 m² · 3 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 170000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
