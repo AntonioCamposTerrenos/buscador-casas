@@ -1844,5 +1844,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T18:55",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/caravaca-de-la-cruz/parking-jardin-terraza-patio-no-amueblado/191538398/d",
+  "resumen": "117.800 € casa-chalet · Avenida Carretera de Granada 152, Caravaca de la Cruz 3 habs · 121 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 117800,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T18:55",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/mazarron-casco-urbano/191509360/d",
+  "resumen": "50.000 € casa-chalet , Mazarrón 2 habs · 78 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 50000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
