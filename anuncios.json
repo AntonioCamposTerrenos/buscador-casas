@@ -1247,5 +1247,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T09:56",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/torre-pacheco-ciudad/191727942/d",
+  "resumen": "NOVEDAD 169.738 € casa-chalet · Calle AGUSTIN LARA, Torre-Pacheco 4 habs · 215 m² · 3 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 169738,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
