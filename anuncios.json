@@ -1816,5 +1816,20 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T15:54",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113374363/",
+  "resumen": "Hola, Antonio Campos Terrenos, 1 anuncio recién publicado con tus criterios. Ver 26 fotos Casa o chalet independiente en Puerto, Mazarrón 174.999 € 1.483 €/m² 3 hab.     118 m² Contactar Ver todos los anuncios de casas rústicas, chalets independientes, villas, cortijos en Bajo Guadalentín",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/03/9f/60/1503032388.jpg"
+  ],
+  "precio": 174999,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
