@@ -1762,5 +1762,20 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-24T11:52",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113290671/",
+  "resumen": "Hola, Antonio Campos Terrenos, 1 anuncio recién publicado con tus criterios. Ver 16 fotos Casa o chalet independiente en Calle Campoamor, 19, Balsapintada - El ... 61.500 € 351 €/m² 4 hab.     175 m² CASA EN RUINAS APUNTALADA POR PELIGRO DE DESPRENDIMIENTO DEL TECHO.\r\nACTUALMENTE EN PERIODO DE OFERT",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/8f/5a/d4/1499998339.jpg"
+  ],
+  "precio": 61500,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
