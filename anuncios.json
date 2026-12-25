@@ -2543,5 +2543,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T16:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/parking/191707465/d",
+  "resumen": "173.000 € casa-chalet · Calle San José 39, Cartagena 2 habs · 115 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 173000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T16:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/la-aljorra/191660154/d",
+  "resumen": "165.000 € casa-chalet , Cartagena 2 habs · 80 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 165000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
