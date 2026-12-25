@@ -2348,5 +2348,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T13:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/santa-lucia/191656390/d",
+  "resumen": "62.000 € casa-chalet · Fragata - Santa Lucia, Cartagena 3 habs · 98 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 62000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T13:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cehegin/cehegin/191656093/d",
+  "resumen": "45.000 € casa-chalet · Campillo de los Jimenez, Cehegín 4 habs · 189 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 45000,
+  "terreno_m2": null,
+  "municipio": "cehegín",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
