@@ -1935,5 +1935,275 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112579761/",
+  "resumen": "Recomendación Casa o chalet independiente en Plaza Diputación, Aledo 55.000 € 19 €/m² 1 hab.     2.837 m² Esta increíble villa en venta se encuentra cercana a Aledo en la zona del Llano de las Cab... Ver 31 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/c7/37/bd/1474774991.jpg"
+  ],
+  "precio": 55000,
+  "terreno_m2": null,
+  "municipio": "aledo",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112597188/",
+  "resumen": "Recomendación Chalet adosado en Calle Mayor Triana, Totana 103.053 € 1.610 €/m² 2 hab.     64 m² Desde PCS inmobiliaria nos complace anunciar la venta de esta preciosidad de casa modular.... Ver 11 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/ae/2f/b1/1475352883.jpg"
+  ],
+  "precio": 103053,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/111396738/",
+  "resumen": "Recomendación Finca rústica en Marjal Blanco Camino Borges, Sangonera la Verde, Murc... 164.900 € 1.374 €/m² 2 hab.     120 m² Youpiso le presenta este maravilloso inmueble ubicado en una de las mejores zonas de Murci... Ver 8 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/d2/59/d3/1435201021.jpg"
+  ],
+  "precio": 164900,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113315700/",
+  "resumen": "Recomendación Casa o chalet en Calle Campoamor, Balsapintada - El Estrecho, Fuente-Á... 61.500 € 5.125 €/m² 5 hab.     12 m² BALSAPINTADA\r\n****SIN COMISIONES DE AGENCIA*****\r\nPuja o subasta al alza hasta 26/12/2026\r\n\r\nE... Ver 25 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/69/03/26/1500919148.jpg"
+  ],
+  "precio": 61500,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113334294/",
+  "resumen": "Recomendación Casa o chalet en Calle Campoamor, Balsapintada - El Estrecho, Fuente-Á... 61.500 € 809 €/m² 3 hab.     76 m² Vivienda para rehabilitación integral. El inmueble presenta graves daños estructurales. Ac... Ver 5 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/02/bc/1a/1501588633.jpg"
+  ],
+  "precio": 61500,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113290991/",
+  "resumen": "Recomendación Casa o chalet en Calle Campoamor, Balsapintada - El Estrecho, Fuente-Á... 61.500 € 809 €/m² 3 hab.     76 m² Vivienda para rehabilitación integral. El inmueble presenta graves daños estructurales. Ac... Ver 5 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/8b/31/4a/1500007814.jpg"
+  ],
+  "precio": 61500,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/107698574/",
+  "resumen": "Recomendación Casa o chalet en Calle Santiago, Huéscar 11.400 € 93 €/m² 4 hab.     122 m² Casa adosada de 275 m² situada en la localidad de Huéscar, provincia de Granada. Construid... Ver 6 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/7d/25/29/1320155006.jpg"
+  ],
+  "precio": 11400,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/111573017/",
+  "resumen": "Recomendación Finca rústica en Barrio el Barón, Huéscar 129.950 € 1.226 €/m² 3 hab.     106 m² Casa cueva con ampliación y terraza, Huéscar – Granada\r\n\r\nEsta casa cueva lista para entrar ... Ver 13 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/27/88/62/1440846358.jpg"
+  ],
+  "precio": 129950,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113135384/",
+  "resumen": "Recomendación Finca rústica en Huéscar 110.000 € 200 €/m² 3 hab.     550 m² Se vende una magnífica casa cueva en Huéscar, una vivienda con un encanto muy especial que... Ver 30 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/c0/b3/aa/1494238082.jpg"
+  ],
+  "precio": 110000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/106233124/",
+  "resumen": "Recomendación Casa o chalet independiente en Caravaca de la Cruz 32.000 € 110 €/m² 5 hab.     290 m² 5 dormitorios, 2 cuartos de baño, 1 aseo, 290 m2 construidos, 260 m2 útiles, chimenea, coc... Ver 8 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/92/5d/5f/1375726246.jpg"
+  ],
+  "precio": 32000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/106552390/",
+  "resumen": "Recomendación Casa o chalet independiente en Caravaca de la Cruz 200.000 € 439 €/m² 8 hab.     456 m² 8 dormitorios, 3 cuartos de baño, 456 m2 construidos, 410 m2 útiles, cochera, pintura yeso... Ver 20 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/83/e5/8c/1344868662.jpg"
+  ],
+  "precio": 200000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/99559854/",
+  "resumen": "Recomendación Casa o chalet independiente en Caravaca de la Cruz 145.000 € 636 €/m² 5 hab.     228 m² Casa en los royos para disfrutar, se puede alquilar para turismo rural, tiene 5 dormitorio... Ver 20 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/47/0c/57/1344868826.jpg"
+  ],
+  "precio": 145000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113075356/",
+  "resumen": "Recomendación Casa o chalet independiente en Carretera de Murcia, Cehegin 79.000 € 293 €/m² 2 hab.     270 m² Casa en CEHEGIN, con 270 m² construidos, 1700 m² metros de parcela, 2 dormitorios, 1 baños... Ver 14 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/8c/ac/28/1492158199.jpg"
+  ],
+  "precio": 79000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113034393/",
+  "resumen": "Recomendación Chalet adosado en Cehegin 125.000 € 500 €/m² 4 hab.     250 m² � BONITA CASA EN VENTA EN CEHEGÍN, MURCIA Se vende magnífica vivienda situada en el barrio... Ver 30 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/38/0a/a8/1490682697.jpg"
+  ],
+  "precio": 125000,
+  "terreno_m2": null,
+  "municipio": "cehegín",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113034203/",
+  "resumen": "Recomendación Casa o chalet independiente en Cehegin 78.000 € 312 €/m² 3 hab.     250 m² Si buscas tranquilidad, espacio y la posibilidad de crear la vivienda de tus sueños, esta ... Ver 43 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/a3/3e/3f/1491571574.jpg"
+  ],
+  "precio": 78000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112495145/",
+  "resumen": "Recomendación Casa o chalet independiente en Moratalla 66.000 € 320 €/m² 5 hab.     206 m² ¿Buscas una vivienda con personalidad en uno de los municipios con mayor atractivo natural... Ver 27 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/ac/2b/ac/1497841024.jpg"
+  ],
+  "precio": 66000,
+  "terreno_m2": null,
+  "municipio": "moratalla",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T03:58",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/110089406/",
+  "resumen": "Recomendación Chalet adosado en Moratalla 115.000 € 885 €/m² 3 hab.     130 m² Descubre esta magnífica casa adosada, un verdadero refugio de paz y confort, situada en un... Ver 16 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/d7/b4/fb/1493887179.jpg"
+  ],
+  "precio": 115000,
+  "terreno_m2": null,
+  "municipio": "moratalla",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-25T03:58",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/106775498/",
+  "resumen": "Recomendación Casa o chalet independiente en Moratalla 70.000 € 667 €/m² 4 hab.     105 m² En pleno corazón del casco antiguo, donde la historia se respira en cada rincón y la tranq... Ver 20 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/9d/c9/32/1493886292.jpg"
+  ],
+  "precio": 70000,
+  "terreno_m2": null,
+  "municipio": "moratalla",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
