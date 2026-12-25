@@ -2296,5 +2296,57 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T12:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/parking-jardin-trastero-patio/191686664/d",
+  "resumen": "166.400 € casa-chalet , Mazarrón 3 habs · 130 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 166400,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T12:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/poligono-santa-ana/191706050/d",
+  "resumen": "85.000 € casa-chalet · Calle Enrique Granados, Cartagena 1 hab · 133 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 85000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T12:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/parking-jardin-trastero-patio/191687146/d",
+  "resumen": "166.400 € casa-chalet , Mazarrón 3 habs · 130 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 166400,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T12:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/poligono-santa-ana/191706051/d",
+  "resumen": "75.000 € casa-chalet · Calle Río Llobregat, Cartagena 1 hab · 114 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 75000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
