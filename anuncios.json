@@ -2283,5 +2283,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T11:46",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/parking-terraza/191655218/d",
+  "resumen": "162.800 € casa-chalet · Sierra de la Pila, Mazarrón 3 habs · 83 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 162800,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
