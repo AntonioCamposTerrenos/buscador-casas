@@ -2569,5 +2569,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T17:44",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cehegin/cehegin/191691490/d",
+  "resumen": "OCUPADO ILEGAL. 59.000 € casa-chalet , Cehegín 4 habs · 172 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 59000,
+  "terreno_m2": null,
+  "municipio": "cehegín",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
  }
 ]
