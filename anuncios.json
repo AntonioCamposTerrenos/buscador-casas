@@ -2244,5 +2244,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T08:17",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mula/patio/191704848/d",
+  "resumen": "63.100 € casa-chalet · Calle Arcilla 3, Mula 3 habs · 82 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 63100,
+  "terreno_m2": null,
+  "municipio": "mula",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
