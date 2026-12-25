@@ -2257,5 +2257,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T09:53",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/aire-acondicionado-calefaccion-parking-jardin-patio-amueblado/191626674/d",
+  "resumen": "164.900 € casa-chalet , Cartagena 2 habs · 66 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 164900,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T09:53",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/aire-acondicionado-parking-jardin-patio-amueblado/191626654/d",
+  "resumen": "168.500 € casa-chalet , Cartagena 2 habs · 66 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 168500,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
