@@ -2465,5 +2465,83 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T15:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/el-algar/191658830/d",
+  "resumen": "97.951 € casa-chalet · ELOY GONZALO, Cartagena 3 habs · 91 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 97951,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T15:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/jimenado/191659212/d",
+  "resumen": "165.321 € casa-chalet · Del Miro, Torre-Pacheco 6 habs · 209 m² · 3 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 165321,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T15:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/nueva-cartagena/191658825/d",
+  "resumen": "80.000 € casa-chalet · DIAMANTE - SAN ANTON, Cartagena 3 habs · 87 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 80000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T15:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/san-gines/191658542/d",
+  "resumen": "112.000 € casa-chalet · OESTE, Cartagena 2 habs · 76 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 112000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T15:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/caravaca-de-la-cruz/caravaca-de-la-cruz/191658453/d",
+  "resumen": "71.000 € casa-chalet · BARRIO NUEVO ALTO, Caravaca de la Cruz 3 habs · 98 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 71000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T15:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/los-barreros-cuatro-santos/191658602/d",
+  "resumen": "128.000 € casa-chalet · TRECE DE SEPTIEMBRE, Cartagena 4 habs · 110 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 128000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
