@@ -2205,5 +2205,44 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T05:58",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/caravaca-de-la-cruz/caravaca-de-la-cruz/191730700/d",
+  "resumen": "NOVEDAD 32.000 € casa-chalet , Caravaca de la Cruz 4 habs · 191 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 32000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T05:58",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/aire-acondicionado-calefaccion-parking-terraza-trastero-amueblado-internet/191511386/d",
+  "resumen": "170.000 € casa-chalet , Cartagena 3 habs · 105 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 170000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T05:58",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/santa-lucia/191730702/d",
+  "resumen": "NOVEDAD 31.000 € casa-chalet , Cartagena 2 habs · 88 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 31000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
