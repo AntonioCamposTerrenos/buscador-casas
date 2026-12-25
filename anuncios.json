@@ -2582,5 +2582,44 @@
   "piscina": false,
   "cumple": false,
   "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-25T18:52",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/mazarron-casco-urbano/191690279/d",
+  "resumen": "OCUPADO ILEGAL. 75.744 € casa-chalet , Mazarrón 3 habs · 167 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 75744,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-25T18:52",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/terraza-piscina/191547817/d",
+  "resumen": "159.900 € casa-chalet · ADELFAS LAS -ESTRELLA MAR, Cartagena 1 hab · 50 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 159900,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-25T18:52",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cehegin/cehegin/191463882/d",
+  "resumen": "63.000 € casa-chalet , Cehegín 174 m² Ver anuncio",
+  "imagenes": [],
+  "precio": 63000,
+  "terreno_m2": null,
+  "municipio": "cehegín",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
