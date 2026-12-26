@@ -2969,5 +2969,20 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T10:41",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/104896848/",
+  "resumen": "Hola, Antonio Campos Terrenos, 1 anuncio recién publicado con tus criterios. Ver 11 fotos Casa de pueblo en Avenida de España, 52, Los Nietos, Cartagena 85.000 € 1.076 €/m² 4 hab.     79 m² ¡A solo 40 metros del Mar Menor! Primera planta con terrado solárium y un potencial increíble en Los Nietos!\r\n",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/c2/2e/ba/1501551886.jpg"
+  ],
+  "precio": 85000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
