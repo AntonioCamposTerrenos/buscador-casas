@@ -3062,5 +3062,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T17:39",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/totana/totana/191698163/d",
+  "resumen": "132.000 € casa-chalet · Rúa La Estación 18, Totana 4 habs · 110 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 132000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
