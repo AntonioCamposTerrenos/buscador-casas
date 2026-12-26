@@ -2891,5 +2891,83 @@
   "piscina": false,
   "cumple": false,
   "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2026-12-26T07:00",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/terraza-patio/191585419/d",
+  "resumen": "170.000 € casa-chalet · Calle de Berizo 17, Cartagena 6 habs · 127 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 170000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T07:00",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/terraza-patio/191585411/d",
+  "resumen": "85.000 € casa-chalet · Calle Berizo 19, Cartagena 3 habs · 64 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 85000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T07:00",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/jimenado/191712120/d",
+  "resumen": "81.000 € casa-chalet · Ruiseñor, Torre-Pacheco 3 habs · 141 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 81000,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T07:00",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/totana/totana/191711972/d",
+  "resumen": "72.000 € casa-chalet · CL SAN JOSE, Totana 4 habs · 139 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 72000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T07:00",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/torre-pacheco-ciudad/191712126/d",
+  "resumen": "135.500 € casa-chalet · Rio Nalón, Torre-Pacheco 4 habs · 128 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 135500,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T07:00",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/parking-terraza-patio/191712137/d",
+  "resumen": "108.000 € casa-chalet · Juan De Cobato, Torre-Pacheco 4 habs · 122 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 108000,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
