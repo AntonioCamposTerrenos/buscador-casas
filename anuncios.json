@@ -3010,5 +3010,44 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T14:41",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/parking-trastero-patio/191670839/d",
+  "resumen": "160.000 € casa-chalet , Mazarrón 4 habs · 172 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 160000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T14:41",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/aire-acondicionado-calefaccion-patio-amueblado/191558091/d",
+  "resumen": "160.000 € casa-chalet , Mazarrón 3 habs · 79 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 160000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T14:41",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/aire-acondicionado-calefaccion-parking-jardin-terraza-amueblado/177431305/d",
+  "resumen": "169.995 € casa-chalet · Puerto de Mazarrón, Las Balsicas, Mazarrón 3 habs · 198 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 169995,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
