@@ -2997,5 +2997,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T13:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/parking-trastero-patio/191671053/d",
+  "resumen": "160.000 € casa-chalet , Mazarrón 3 habs · 175 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 160000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
