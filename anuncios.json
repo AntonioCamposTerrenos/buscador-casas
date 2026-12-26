@@ -3075,5 +3075,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T18:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/mazarron-casco-urbano/191698719/d",
+  "resumen": "141.000 € casa-chalet · Calle Carricoche 4, Mazarrón 2 habs · 60 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 141000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T18:50",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/aire-acondicionado-calefaccion-parking-jardin-trastero-patio-no-amueblado/191717666/d",
+  "resumen": "140.000 € casa-chalet · Calle Morse 2Q, Torre-Pacheco 2 habs · 110 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 140000,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
