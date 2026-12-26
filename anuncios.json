@@ -2984,5 +2984,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-26T12:54",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/aire-acondicionado-calefaccion-parking-jardin-terraza-trastero-patio-amueblado/191556168/d",
+  "resumen": "139.000 € finca rústica · Calle SALVIAS - SALADILLO, Mazarrón 1 hab · 159 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 139000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
