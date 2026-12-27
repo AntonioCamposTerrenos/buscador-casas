@@ -3326,5 +3326,18 @@
   "piscina": false,
   "cumple": false,
   "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-27T12:56",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mula/mula/191473625/d",
+  "resumen": "124.000 € casa-chalet · Calle PAEZ 7, Mula 4 habs · 204 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 124000,
+  "terreno_m2": null,
+  "municipio": "mula",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
