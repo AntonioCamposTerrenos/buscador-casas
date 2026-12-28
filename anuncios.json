@@ -7238,5 +7238,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T19:53",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/totana/parking-jardin-piscina/191650464/d",
+  "resumen": "150.000 € casa-chalet · Calle Zona de la Huerta S/N, Totana 2 habs · 2155 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 150000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
