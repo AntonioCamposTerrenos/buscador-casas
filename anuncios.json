@@ -6289,5 +6289,333 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113379749/",
+  "resumen": "Hola, Antonio Campos Terrenos, 1 anuncio recién publicado con tus criterios. Ver 11 fotos Casa de pueblo en Cabezuela s/n, Caravaca de la Cruz 99.000 € 412 €/m² 7 hab.     240 m² 240 m² construidos, obra nueva solar de 830 m². La casa tiene dos plantas con posibilidad de hacer hasta tres viviendas. ",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/2f/d3/86/1503252664.jpg"
+  ],
+  "precio": 99000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/#utm_source=remarketing&utm_medium=email&utm_campaign=email_particular_header",
+  "resumen": "",
+  "imagenes": [],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i46921000000442.htm",
+  "resumen": "179.000 € Ha bajado 11.000 € Masía en Caravaca de la Cruz Carretera Vieja de Archivel 126 Chale... 266m 2 | 4 hab. Chalet unifamiliar aislado, con Piscina en Parcela vallada de 10.000 m2. Es...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/46921-442/_2e79f9f4-b4f2-4069-ac99-39070e658326.jpg"
+  ],
+  "precio": 179000,
+  "terreno_m2": 10000,
+  "municipio": "caravaca",
+  "piscina": true,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i9146001855910.htm",
+  "resumen": "117.800 € Ha bajado 7.200 € Chalet en Caravaca de la Cruz Chalet con licencia para una vivienda... 130m 2 | 4 hab. ¡Atención amantes de la tranquilidad y la belleza natural! En Benablón, a t...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/9146-1855910/_e087d4fb-88c7-4f51-bb90-c8ea8ef00452.jpg"
+  ],
+  "precio": 117800,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i9146001856490.htm",
+  "resumen": "148.000 € Casa en Caravaca de la Cruz Casa en venta en PEDANIAS Y NOROESTE 160m 2 | 3 hab. ?? Tu refugio perfecto en Los Prados (Caravaca de la Cruz) Si buscas una viv...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/9146-1856490/_5acc8e54-8309-4d23-9091-0d8a728a915f.jpg"
+  ],
+  "precio": 148000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i9146001856523.htm",
+  "resumen": "450.000 € Masía en Caravaca de la Cruz Cortijo en venta en PEDANIAS Y NOROESTE 674m 2 | 4 hab. FINCA EN VENTA CON GRAN CASA Y MÁS DE 36.000 M² DE TERRENO EN LA ENCARNACIÓN ...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/9146-1856523/_626cf74f-06ab-4514-a776-1fdd68821786.jpg"
+  ],
+  "precio": 450000,
+  "terreno_m2": 36000,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i36906000009663.htm",
+  "resumen": "1.500.000 € Ha bajado 200.000 € Masía en Caravaca de la Cruz Camino VIAL-5(EL LLANO) Finca rústica... 61153m 2 | 4 hab. Presentamos una finca rústica única de más de 60.000 m2, ubicada en un lugar ...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/36906-9663/_bac7c095-e030-49fc-81c2-1c3eae4a68b3.jpg"
+  ],
+  "precio": 1500000,
+  "terreno_m2": 61153,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i40614000006832.htm",
+  "resumen": "179.000 € Ha bajado 11.000 € Casa en Caravaca de la Cruz Paraje De Los Ojos 267m 2 | 4 hab. NO COBRAMOS COMISIÓN DE INTERMEDIACIÓN AL COMPRADOR Excelente oportunidad de...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/40614-6832/_c13496bc-c165-444b-90bb-0424a2d80edc.jpg"
+  ],
+  "precio": 179000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i19471000000114.htm",
+  "resumen": "150.000 € Piso en Calasparra GRAN OPORTUNIDAD DE PISO EN EL CENTRO... 200m 2 | 5 hab. Vivienda de 200 m2 en el centro del pueblo, en primera planta, con ascensor....",
+  "imagenes": [
+   "https://images.habimg.com/imgh/19471-114/_69e86b1d-b681-425c-91fd-d1289c702cff.jpg"
+  ],
+  "precio": 150000,
+  "terreno_m2": null,
+  "municipio": "calasparra",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i19471000000141.htm",
+  "resumen": "170.000 € Masía en Calasparra GRAN OPORTUNIDAD DE CASA DE CAMPO 250m 2 | 7 hab. Magnífica vivienda de 250 m² situada en una amplia parcela de 900 m², a un pa...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/19471-141/_53d63337-ea43-463e-977d-da01d44d5e9c.jpg"
+  ],
+  "precio": 170000,
+  "terreno_m2": 900,
+  "municipio": "calasparra",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i19471000000158.htm",
+  "resumen": "205.000 € Casa en Calasparra Espectacular vivienda de tres plantas... 200m 2 | 6 hab. Planta baja: gran bajo comercial con múltiples posibilidades. Primera plant...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/19471-158/_7103bb0f-74a8-4810-9240-f72f2c581a52.jpg"
+  ],
+  "precio": 205000,
+  "terreno_m2": null,
+  "municipio": "calasparra",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i29241000000644.htm",
+  "resumen": "144.500 € Ha bajado 19.000 € Dúplex en Bullas DUPLEX UBICADO EN BULLAS 200m 2 | 3 hab. Presentamos este magnífico dúplex luminoso en la encantadora localidad de Bul...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/29241-644/_9c8dc653-226b-4d11-a582-7f8b55410351.jpg"
+  ],
+  "precio": 144500,
+  "terreno_m2": null,
+  "municipio": "bullas",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i29241000000697.htm",
+  "resumen": "174.500 € Masía en Cehegín Calle MIGUEL ANGEL 9 Casa de 3 planta... 270m 2 | 4 hab. Descubre esta amplia vivienda de 3 plantas situada en una zona tranquila de C...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/29241-697/_61a89c46-a874-4528-8841-8b44ed0fce83.jpg"
+  ],
+  "precio": 174500,
+  "terreno_m2": null,
+  "municipio": "cehegín",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i30303000038664.htm",
+  "resumen": "170.000 € Ha subido 71.000 € Casa en Calasparra PARADA 13 268m 2 | 6 hab. Maravillosa casa ubicada en Calasparra. Con un total 267.54 m2, se distribuye...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/30303-38664/_fabe66ac-7dd7-4112-9526-f574bc6aa57f.jpg"
+  ],
+  "precio": 170000,
+  "terreno_m2": null,
+  "municipio": "calasparra",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i40550000000732.htm",
+  "resumen": "190.000 € Casa adosada en Cehegín Carretera de Murcia 13 ?? ¡EXCLUSIVA ... 200m 2 | 3 hab. ?? ¡EXCLUSIVA VIVIENDA DE OBRA NUEVA EN CEHEGÍN! | BARRIO DE LAS MARAVILLAS –...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/40550-732/_4d6b47d8-035d-46c0-8224-70d56a2f574a.jpg"
+  ],
+  "precio": 190000,
+  "terreno_m2": null,
+  "municipio": "cehegín",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i40977000000490.htm",
+  "resumen": "200.000 € Apartamento en Cehegín 295m 2 | 4 hab. AFS Real Estate comercializa esta vivienda con encanto situada en pleno casco...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/40977-490/_2beba0b4-2b1b-49c7-88aa-fed829e52c77.jpg"
+  ],
+  "precio": 200000,
+  "terreno_m2": null,
+  "municipio": "cehegín",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i40977000000554.htm",
+  "resumen": "150.000 € Masía en Bullas 323m 2 | 6 hab. AFS Real Estate comercializa esta amplia casa de pueblo situada en pleno casc...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/40977-554/_7ff6d4cb-9e7d-43a0-90e7-5ca3d348d2b4.jpg"
+  ],
+  "precio": 150000,
+  "terreno_m2": null,
+  "municipio": "bullas",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i40977000000608.htm",
+  "resumen": "140.000 € Piso en Calasparra 189m 2 | 4 hab. AFS Casas y Fincas pone a la venta este espacioso piso en Calasparra, resulta...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/40977-608/_286eba07-5dc7-4f41-9603-c5d7d122f33b.jpg"
+  ],
+  "precio": 140000,
+  "terreno_m2": null,
+  "municipio": "calasparra",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i45396000008069.htm",
+  "resumen": "170.000 € Casa en Calasparra CASA EN CALASPARRA 234m 2 | 5 hab. Venta de vivienda en CALASPARRA, MURCIA. VIVIENDA CON INCIDENCIAS: INMUEBLE S...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/45396-8069/_87a76785-9534-4796-aa7b-ff845ef66b51.jpg"
+  ],
+  "precio": 170000,
+  "terreno_m2": null,
+  "municipio": "calasparra",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i46921000000835.htm",
+  "resumen": "170.000 € Ha subido 71.000 € Casa en Calasparra Calle de la Parada Casa adosada en ve... 234m 2 | 6 hab. Casa adosada en venta en calle Parada, Calasparra. Murcia. \"A la venta una v...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/46921-835/_f9418ba5-44a9-43d6-ab6f-7bc96bc5c1a8.jpg"
+  ],
+  "precio": 170000,
+  "terreno_m2": null,
+  "municipio": "calasparra",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i46921000000948.htm",
+  "resumen": "150.000 € Casa en Caravaca de la Cruz Carretera (PINIL)ALMUDEMA Amplia Casa... 285m 2 | 5 hab. ?? Amplia vivienda situada en la tranquila pedanía de Pinilla, perteneciente ...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/46921-948/_19fc8e2b-72cc-4585-b89f-f197dfe6ab68.jpg"
+  ],
+  "precio": 150000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T09:10",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i55427000002599.htm",
+  "resumen": "150.000 € Casa en Bullas Calle Juan de la Gloria Artero 286m 2 | 6 hab. INMOVERSE comercializa esta magnífica casa de pueblo en el corazón de Bullas ...",
+  "imagenes": [
+   "https://images.habimg.com/imgh/55427-2599/_50a72897-05aa-47fa-a830-b20970744200.jpg"
+  ],
+  "precio": 150000,
+  "terreno_m2": null,
+  "municipio": "bullas",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
