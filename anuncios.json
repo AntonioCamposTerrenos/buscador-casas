@@ -7160,5 +7160,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T14:16",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/barrio-de-peral-san-felix/191533114/d",
+  "resumen": "87.000 € casa-chalet · Calle de la Marina, Cartagena 3 habs · 130 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 87000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T14:16",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cehegin/parking-jardin-trastero-patio-piscina-no-amueblado/191647721/d",
+  "resumen": "139.000 € casa-chalet · Carretera de Murcia 13, Cehegín 1 hab · 120 m² · 4 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 139000,
+  "terreno_m2": null,
+  "municipio": "cehegín",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
