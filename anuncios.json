@@ -7251,5 +7251,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T21:46",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/piscina/191651845/d",
+  "resumen": "155.000 € casa-chalet , Cartagena 3 habs · 110 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 155000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
