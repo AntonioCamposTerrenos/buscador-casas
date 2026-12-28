@@ -7186,5 +7186,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T15:55",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mula/jardin/191648230/d",
+  "resumen": "22.000 € casa-chalet · Calle de Polígono F 180, Mula 2 habs · 56 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 22000,
+  "terreno_m2": null,
+  "municipio": "mula",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
