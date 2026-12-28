@@ -6617,5 +6617,535 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113381243/",
+  "resumen": "Hola, Antonio Campos Terrenos, 1 anuncio recién publicado con tus criterios. Ver 26 fotos Casa o chalet independiente en Calle Río Guadalentín, Bahía, Mazarrón 145.000 € 1.115 €/m² 3 hab.     130 m² En Inmobiliaria Ganu ponemos a la venta éste dúplex ubicado en una zona estratégica, ya que está a un",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/c8/3b/a8/1503326538.jpg"
+  ],
+  "precio": 145000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/la-cumbre-cuatro-plumas/191577181/d",
+  "resumen": "99.000 € casa-chalet , Mazarrón 3 habs · 75 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 99000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i47105000001212/28441440/live_m28441440202612280913464570/alertas/email/lo-89/20261228-m_nuevoreenviado_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/47105-1212/_2951464a-0cff-4d41-8fe0-27a0a344eabc.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i47105000001212/28441440/live_m28441440202612280913464570/alertas/email/lo-89/20261228-m_nuevoreenviado_gmail-com_titulo.htm",
+  "resumen": "180.000 € Chalet en Totana Calle Zona El Raiguero S/N Venta de V... 20000m 2 | 3 hab. Esta magnífica villa en Totana ofrece un diseño espacioso con una superficie ...",
+  "imagenes": [],
+  "precio": 180000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i47105000001212/28441440/live_m28441440202612280913464570/alertas/email/lo-89/20261228-m_nuevoreenviado_gmail-com_titulo.htm&utm_term=favorito_alerta",
+  "resumen": "",
+  "imagenes": [],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/p28331004594138/28441440/live_m28441440202612280913464570/alertas/email/lo-5/20261228-m_ondestacada_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/28331-4594138/_fcdf96cc-b085-46d6-a22d-a81a8d0ba395.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/p28331004594138/28441440/live_m28441440202612280913464570/alertas/email/lo-5/20261228-m_ondestacada_gmail-com_titulo.htm",
+  "resumen": "Te recomendamos Obra nueva desde 144.000 € Mazarrón Calle Trafalgar Descubre esta formidable promoción cercana a la playa y situada en pleno centro de la población costera de Puerto de Mazarrón.\r\nDéjate sed...",
+  "imagenes": [],
+  "precio": 144000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52793000019280/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/52793-19280/_ee6cb899-23a5-4f2e-b104-19d96b2c1e64.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52793000019280/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 160.000 € Piso en Totana 128m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 160000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52592000007176/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/52592-7176/_de30cb28-5ff1-41e5-b5c3-f65237a3907a.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52592000007176/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 110.000 € Piso en Totana 92m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 110000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52793000004019/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/52793-4019/_db4990ba-96da-41f0-b0da-c2a95ac582e5.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52793000004019/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa 47.067 € Casa en Totana 100m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 47067,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i53220000000123/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/53220-123/_d7c9ab93-f505-4d6b-a68d-800485c78e6f.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i53220000000123/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa 145.000 € Casa en Totana 120m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 145000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49301000000110/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/49301-110/_c8b8207e-a2dc-48d3-87ca-0982d921ae4a.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49301000000110/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 160.000 € Piso en Totana 140m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 160000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52592000007205/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/52592-7205/_b4b369b1-1690-4bb8-9260-eb06c9c8b860.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52592000007205/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 104.000 € Piso en Totana 90m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 104000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i10216000001275/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/10216-1275/_ac68fcf6-1be9-43eb-8f1f-8b1c7445e7a9.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i10216000001275/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa adosada 69.000 € Casa adosada en Totana 108m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 69000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T10:59",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i56766000000185/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/56766-185/_756ddf93-2efd-4648-9101-00554d052d96.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i56766000000185/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Masía 100.000 € Masía en Totana 132m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 100000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i10216000001292/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/10216-1292/_6aa13fcd-1f48-4430-9370-52b306cbb905.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i10216000001292/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 120.000 € Piso en Totana 98m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 120000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i47105000001010/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/47105-1010/_6754f8ce-a2ac-4eb7-9209-b1939412a5d0.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i47105000001010/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "En Totana 172.000 € Chalet en Totana 1787m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 172000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i47105000001169/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/47105-1169/_3670f6a3-6a6e-4ff3-b600-9802da9fef50.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i47105000001169/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa 139.000 € Casa en Totana 136m 2 | 6 hab.",
+  "imagenes": [],
+  "precio": 139000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52793000019181/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/52793-19181/_3234c7d9-d1d8-47bb-8a8b-743899304ee5.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52793000019181/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 110.000 € Piso en Totana 92m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 110000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i41124000063207/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/41124-63207/_2576c617-90ad-4b4b-a620-86c7d559bfa3.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i41124000063207/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 119.000 € Piso en Totana 117m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 119000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i47105000001244/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/47105-1244/_1e34cf7b-c4d5-4dd9-ae7e-1393c9daa44e.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i47105000001244/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 148.000 € Piso en Totana 114m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 148000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49301000000127/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/49301-127/_052d1fb4-d183-4131-9c25-ce612e450d06.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49301000000127/28441440/live_m28441440202612280913464570/alertas/email/lo-6/20261228-m_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 160.000 € Piso en Totana 90m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 160000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T11:00",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mula/patio-no-amueblado/191530687/d",
+  "resumen": "71.900 € casa-chalet · OCTAVIO LLAMAS, Mula 4 habs · 157 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 71900,
+  "terreno_m2": null,
+  "municipio": "mula",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
