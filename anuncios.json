@@ -7199,5 +7199,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T16:58",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/totana/parking-jardin-piscina/191535684/d",
+  "resumen": "170.000 € casa-chalet · Calle Zona Los Secanos S/N, Totana 3 habs · 2390 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 170000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T16:58",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/jardin/191729451/d",
+  "resumen": "174.999 € casa-chalet , Mazarrón 3 habs · 118 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 174999,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
