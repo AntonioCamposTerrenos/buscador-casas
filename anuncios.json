@@ -6019,5 +6019,275 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113017701/",
+  "resumen": "Recomendación Casa o chalet independiente en Puerto, Mazarrón 176.000 € 2.256 €/m² 3 hab.     78 m² Morales Real Estate pone a la venta EN EXCLUSIVA casa en planta de con parcela de 185m2.\r\n\r\n... Ver 29 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/92/70/3b/1490061810.jpg"
+  ],
+  "precio": 176000,
+  "terreno_m2": 185,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112771665/",
+  "resumen": "Recomendación Chalet adosado en Avenida Doctor Meca, Puerto, Mazarrón 150.000 € 1.250 €/m² 3 hab.     120 m² Tu Buena Casa te presenta esta amplia vivienda de 3 plantas, con licencia turística y múlt... Ver 27 fotos y visita 360",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/67/11/63/1481587316.jpg"
+  ],
+  "precio": 150000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/107446435/",
+  "resumen": "Recomendación Casa o chalet independiente en Puerto, Mazarrón 200.000 € 1.070 €/m² 4 hab.     187 m² Morales Real Estate pone a la venta este piso dúplex en venta en Puerto de Mazarrón.\r\n\r\nSe t... Ver 30 fotos y visita 360",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/4d/47/f8/1321151388.jpg"
+  ],
+  "precio": 200000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/111823020/",
+  "resumen": "Recomendación Chalet pareado en Calle de los Garres, Los Alcázares, Los Alcázares 187.000 € 1.731 €/m² 4 hab.     108 m² Casa adosada a solo 100 metros de la playa en Los Alcázares.\r\n\r\nDescubre esta amplia casa ad... Ver 40 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/37/d7/73/1449578992.jpg"
+  ],
+  "precio": 187000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/109811679/",
+  "resumen": "Recomendación Casa o chalet independiente en Bahía, Mazarrón 180.000 € 2.000 €/m² 4 hab.     90 m² UNA CASA PARA TI. \r\n\r\nPonemos a la venta esta bonita vivienda de 4 DORMITORIOS situada en Ba... Ver 29 fotos y visita 360",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/ba/f2/b4/1386348289.jpg"
+  ],
+  "precio": 180000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/109959980/",
+  "resumen": "Recomendación Casa o chalet independiente en Calle Escuelas, 7, Alumbres-Escombreras... 105.000 € 673 €/m² 4 hab.     156 m² ¡Oportunidad única para crear un hogar a tu medida!\r\n\r\nEsta vivienda a reformar en Cartagena... Ver 30 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/87/08/3d/1411067488.jpg"
+  ],
+  "precio": 105000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/110991007/",
+  "resumen": "Recomendación Chalet adosado en Huéscar 16.500 € 289 €/m² 2 hab.     57 m² Se vende encantador chalet adosado en Granada con 57 mts2 de superficie construida, ideal ... Ver 5 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/ff/b0/40/1421870538.jpg"
+  ],
+  "precio": 16500,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/108946001/",
+  "resumen": "Recomendación Casa de pueblo en Huéscar 81.000 € 178 €/m² 5 hab.     454 m² ¡Descubre esta magnífica casa de pueblo en venta en el corazón de Huéscar! Con un encanto ... Ver 49 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/ea/a3/ee/1359705965.jpg"
+  ],
+  "precio": 81000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112171176/",
+  "resumen": "Recomendación Casa rural en Barrio el Barón, 79, Huéscar 124.950 € 781 €/m² 4 hab.     160 m² ¿Está buscando una vivienda diferente bajo el sol de España? Entonces esta encantadora cas... Ver 25 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/b8/57/d1/1461076092.jpg"
+  ],
+  "precio": 124950,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/109047312/",
+  "resumen": "Recomendación Casa o chalet en Calle Colegio, Caravaca de la Cruz 135.000 € 297 €/m² 10 hab.     455 m² Casa Señorial con Historia y Potencial en Pleno Centro Histórico\r\nEn pleno corazón del cent... Ver 47 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/ea/85/62/1362619527.jpg"
+  ],
+  "precio": 135000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/111602529/",
+  "resumen": "Recomendación Casa de pueblo en Caravaca de la Cruz 99.000 € 990 €/m² 4 hab.     100 m² Encantadora CASA Rural con Parcela de 12.280 m2, en Caravaca de La Cruz, Archivel. Con 4 d... Ver 27 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/7a/28/3e/1441794364.jpg"
+  ],
+  "precio": 99000,
+  "terreno_m2": 12280,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/108217336/",
+  "resumen": "Recomendación Casa o chalet en Caravaca de la Cruz 79.000 € 147 €/m² 7 hab.     538 m² Descubre una Casa Emblemática en el corazón de Archivel\r\n\r\nTe presentamos una vivienda con c... Ver 36 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/1d/59/6d/1337416829.jpg"
+  ],
+  "precio": 79000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112418006/",
+  "resumen": "Recomendación Casa o chalet independiente en burete s/n, Cehegin 180.000 € 1.385 €/m² 3 hab.     130 m² Finca de monte y tierra de regadío en Cehegín, con casa de tres dormitorios en la zona de ... Ver 25 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/12/45/db/1469307274.jpg"
+  ],
+  "precio": 180000,
+  "terreno_m2": 130,
+  "municipio": "cehegín",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112872243/",
+  "resumen": "Recomendación Casa o chalet independiente en Cehegin 150.000 € 333 €/m² 8 hab.     450 m² Casa en CEHEGIN, con 450 m² construidos, 8 dormitorios, 2 baños, 1 garaje/s, para reformar... Ver 40 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/a8/52/99/1485040288.jpg"
+  ],
+  "precio": 150000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/111367789/",
+  "resumen": "Recomendación Casa o chalet independiente en Cehegin 129.000 € 369 €/m² 4 hab.     350 m² Casa en CEHEGIN, con 350 m² construidos, 4 dormitorios, 2 baños, 4 garaje/s, buen estado, ... Ver 11 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/d9/ff/80/1434252483.jpg"
+  ],
+  "precio": 129000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/110231200/",
+  "resumen": "Recomendación Casa o chalet independiente en Moratalla 199.000 € 796 €/m² 4 hab.     250 m² Descubre un refugio único en uno de los paisajes más bellos de Moratalla. Una propiedad co... Ver 42 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/43/07/38/1480664068.jpg"
+  ],
+  "precio": 199000,
+  "terreno_m2": null,
+  "municipio": "moratalla",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/110420202/",
+  "resumen": "Recomendación Casa de pueblo en Moratalla 24.000 € 178 €/m² 2 hab.     135 m² En una zona excepcionalmente tranquila y, al mismo tiempo, a un paso de todos los servicio... Ver 16 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/10/da/7a/1501261413.jpg"
+  ],
+  "precio": 24000,
+  "terreno_m2": null,
+  "municipio": "moratalla",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-28T04:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/107302306/",
+  "resumen": "Recomendación Casa o chalet en Caserio Molino del Puer, Moratalla 4.300 € 49 €/m² 3 hab.     88 m² Vivienda situada en en la localidad de Moratalla, en la provincia de Murcia. La vivienda t... Ver 5 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/58/6d/8a/1317441897.jpg"
+  ],
+  "precio": 4300,
+  "terreno_m2": null,
+  "municipio": "moratalla",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
