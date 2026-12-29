@@ -7720,5 +7720,46 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T18:59",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113391387/",
+  "resumen": "Hola, Antonio Campos Terrenos, 1 anuncio recién publicado con tus criterios. Ver 13 fotos Casa o chalet independiente en Mazarrón, Mazarrón 98.000 € 616 €/m² 3 hab.     159 m² parcela de 210 m² ¿Buscas una casa para reformar y convertirla en el hogar de tus sueños? ❤️ ¡Esta puede ser tu oportunidad!",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/e9/fe/22/1503691569.jpg"
+  ],
+  "precio": 98000,
+  "terreno_m2": 210,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T18:59",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/parking-terraza/191549451/d",
+  "resumen": "155.000 € casa-chalet · Calle de Juan Valera 4, Cartagena 3 habs · 277 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 155000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T18:59",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/patio/191752047/d",
+  "resumen": "NOVEDAD 98.000 € casa-chalet , Mazarrón 3 habs · 159 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 98000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
