@@ -7679,5 +7679,33 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T16:56",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/jimenado/191661581/d",
+  "resumen": "110.000 € casa-chalet · PETIRROJO, Torre-Pacheco 2 habs · 91 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 110000,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T16:56",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113310803/",
+  "resumen": "Hola, Antonio Campos Terrenos, El precio de este anuncio ha bajado de 160.000 € a 150.000 € Ver 20 fotos y visita 360 Finca rústica en La Pinilla - Las Palas, Fuente-Álamo 160.000€ ↓6% 150.000 € 645 €/m² 6 hab.     248 m² parcela de 2.422 m² CASA RURAL EN VENTA EN EL MINGRANO (FUENTE ÁLAMO) – ¡AMPLI",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/65/5c/c5/1500748059.jpg"
+  ],
+  "precio": 160000,
+  "terreno_m2": 2422,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
