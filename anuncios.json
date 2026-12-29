@@ -7614,5 +7614,57 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T14:07",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/barrio-de-peral-san-felix/191658860/d",
+  "resumen": "147.000 € casa-chalet · DOCTOR IBARZ BRUNET, Cartagena 4 habs · 115 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 147000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T14:07",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/san-cayetano/191658481/d",
+  "resumen": "156.000 € casa-chalet · Del Carmen, Torre-Pacheco 3 habs · 85 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 156000,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T14:07",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/playa-sol/191658684/d",
+  "resumen": "111.000 € casa-chalet · Playasol 1, Mazarrón 3 habs · 88 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 111000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T14:07",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/san-gines/191658538/d",
+  "resumen": "50.279 € casa-chalet · ALCALDE ALBERTO COLAO, Cartagena 2 habs · 68 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 50279,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
