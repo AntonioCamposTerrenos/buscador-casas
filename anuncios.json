@@ -7573,5 +7573,46 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T13:02",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/roldan/191657231/d",
+  "resumen": "84.000 € casa-chalet · FRAY BARTOLOME CASAS, Torre-Pacheco 4 habs · 91 m² · 3 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 84000,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T13:02",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/alumbres-escombreras/191656216/d",
+  "resumen": "105.000 € casa-chalet · Escuelas - Alumbres, Cartagena 4 habs · 156 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 105000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T13:02",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113273790/",
+  "resumen": "Hola, Antonio Campos Terrenos, 1 anuncio recién publicado con tus criterios. Ver 26 fotos Casa o chalet independiente en Los Dolores-Los Gabatos, Cartagena 125.000 € 781 €/m² 4 hab.     160 m² parcela de 220 m² Casa en venta situada en la zona de Los Dolores-Los Gabatos, en Cartagena, una ubicación ",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/c0/a9/99/1499372969.jpg"
+  ],
+  "precio": 125000,
+  "terreno_m2": 220,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
