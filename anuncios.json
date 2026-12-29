@@ -7560,5 +7560,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T10:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/aire-acondicionado-parking-terraza-patio-no-amueblado/191655625/d",
+  "resumen": "154.000 € casa-chalet · Calle Fernando Poo, Cartagena 3 habs · 84 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 154000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
