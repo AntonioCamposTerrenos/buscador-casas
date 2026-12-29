@@ -7707,5 +7707,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-29T17:52",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/totana/piscina-amueblado/191751250/d",
+  "resumen": "NOVEDAD 150.000 € casa-chalet , Totana 2 habs · 74 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 150000,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
