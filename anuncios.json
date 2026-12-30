@@ -8572,5 +8572,20 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T14:05",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113395266/",
+  "resumen": "Hola, Antonio Campos Terrenos, 1 anuncio recién publicado con tus criterios. Ver 32 fotos Casa o chalet independiente en Calle Río Guadalentín, Bahía, Mazarrón 157.900 € 3.096 €/m² 3 hab.     51 m² parcela de 167 m² CASA EN PLANTA BAJA PARA REFORMAR A 400 M DEL MAR EN LA ISLA, PUERTO DE MAZARRÓN — R",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/6f/dd/0a/1503849544.jpg"
+  ],
+  "precio": 157900,
+  "terreno_m2": 167,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
