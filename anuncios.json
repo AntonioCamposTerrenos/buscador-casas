@@ -9104,5 +9104,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T19:55",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/torre-pacheco/torre-pacheco-ciudad/191613208/d",
+  "resumen": "55.000 € casa-chalet · 30700, Torre-Pacheco 2 habs · 111 m² Ver anuncio",
+  "imagenes": [],
+  "precio": 55000,
+  "terreno_m2": null,
+  "municipio": "torre-pacheco",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T19:55",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/parking/191759993/d",
+  "resumen": "NOVEDAD 114.000 € casa-chalet · Calle San Bartolomé 7, Cartagena 3 habs · 148 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 114000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
