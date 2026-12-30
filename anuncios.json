@@ -9130,5 +9130,494 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i41192000001666/28441434/live_n28441434202612302020419200/alertas/email/lo-93/20261230-n_nuevoreenviado_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/41192-1666/_308c0eaa-33da-4a8e-a4ca-1ec029606041.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i41192000001666/28441434/live_n28441434202612302020419200/alertas/email/lo-93/20261230-n_nuevoreenviado_gmail-com_titulo.htm",
+  "resumen": "70.000 € Chalet en Fuente Álamo de Murcia - La... CHALET EN CONSTRUCCIÓN EN CUEVAS DE R... 146m 2 | 4 hab. CHALET EN CONSTRUCCIÓN EN CUEVAS DE REYLLO – REF. 1000\r\n\r\nDescubre esta viviend...",
+  "imagenes": [],
+  "precio": 70000,
+  "terreno_m2": null,
+  "municipio": "fuente álamo",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i41192000001666/28441434/live_n28441434202612302020419200/alertas/email/lo-93/20261230-n_nuevoreenviado_gmail-com_titulo.htm&utm_term=favorito_alerta",
+  "resumen": "",
+  "imagenes": [],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/p59571004588117/28441434/live_n28441434202612302020419200/alertas/email/lo-17/20261230-n_ondestacada_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/59571-4588117/_5e016733-d97b-4da8-bcc1-2d6c14120bef.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/p59571004588117/28441434/live_n28441434202612302020419200/alertas/email/lo-17/20261230-n_ondestacada_gmail-com_titulo.htm",
+  "resumen": "Te recomendamos Obra nueva desde 190.000 € Cartagena Calle Cabo de Aguas, 1 Dársena Real es una nueva promoción de obra nueva en Cartagena, pensada para quienes buscan una vivienda actual, cómoda y bien conectada....",
+  "imagenes": [],
+  "precio": 190000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37137000000855/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/37137-855/_fd3c2d1b-fa8e-4118-838f-345a10ed6bb8.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37137000000855/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 119.000 € Piso en Cartagena - Nueva Cartagena (... 100m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 119000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i59330000000064/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/59330-64/_e431440e-ca02-4153-b54a-eb6ea98dd155.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i59330000000064/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Apartamento 118.900 € Apartamento en Fuente Álamo de Murcia... 72m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 118900,
+  "terreno_m2": null,
+  "municipio": "fuente álamo",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37565000000410/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/37565-410/_d331016e-a710-4d3c-9b15-60b5b3e82f3f.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37565000000410/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa 115.000 € Casa en Fuente Álamo de Murcia - La P... 237m 2 | 5 hab.",
+  "imagenes": [],
+  "precio": 115000,
+  "terreno_m2": null,
+  "municipio": "fuente álamo",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:51",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i13116000002904/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/13116-2904/_b6db28d8-c71c-408e-bb19-0e9645095629.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i13116000002904/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Ático 165.000 € Ático en Unión (La) - La Unión 97m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 165000,
+  "terreno_m2": null,
+  "municipio": "la unión",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i13012000000072/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/13012-72/_b6700ecf-b922-4bcf-b280-eca38983030f.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i13012000000072/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 80.000 € Piso en Cartagena - Los Nietos (Mar M... 65m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 80000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49646000059212/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/49646-59212/_a2e60872-52fa-45fb-b971-fef698ff3c7d.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49646000059212/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 114.000 € Piso en Fuente Álamo de Murcia - Centro 112m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 114000,
+  "terreno_m2": null,
+  "municipio": "fuente álamo",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i40614000006911/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/40614-6911/_9ee3c19c-f374-4a69-8190-a462844517fd.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i40614000006911/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa adosada 32.800 € Casa adosada en Cartagena - Santa Luc... 92m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 32800,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i9245004381775/28441434/live_n28441434202612302020419200/alertas/email/lo-16/20261230-n_precio_relajado_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/9245-4381775/_7a6ad90c-a9b9-4524-b29a-73b2ee9cad21.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i9245004381775/28441434/live_n28441434202612302020419200/alertas/email/lo-16/20261230-n_precio_relajado_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Por solo 8% más 195.000 € Chalet en Cartagena - Los Urrutias (M... 140m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 195000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i40614000007573/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/40614-7573/_6393ca77-4903-4a54-85af-24f0730d33ad.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i40614000007573/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa 113.000 € Casa en Unión (La) - La Unión 128m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 113000,
+  "terreno_m2": null,
+  "municipio": "la unión",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i9360003351982/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/9360-3351982/_5871aaef-d40a-46fd-b0b1-b78dd6a8cba5.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i9360003351982/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 169.000 € Piso en Cartagena - San Antón (Cartag... 71m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 169000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i12090002416061/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/12090-2416061/_3f0297c2-f385-4d89-9545-e4a90080a60f.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i12090002416061/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 143.000 € Piso en Unión (La) - La Unión 102m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 143000,
+  "terreno_m2": null,
+  "municipio": "la unión",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37793000004368/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/37793-4368/_3e597805-dbba-4653-b9f5-98ce4583064d.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37793000004368/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Apartamento 170.000 € Apartamento en Cartagena - Santa Lucí... 131m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 170000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i41192000001666/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/41192-1666/_308c0eaa-33da-4a8e-a4ca-1ec029606041.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i41192000001666/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "En Fuente Álamo de Murcia 70.000 € Chalet en Fuente Álamo de Murcia - La... 146m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 70000,
+  "terreno_m2": null,
+  "municipio": "fuente álamo",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i60860000000041/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/60860-41/_183dfbea-f3a4-4cf6-90a1-e5078467475f.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i60860000000041/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa 52.000 € Casa en Cartagena - Casco Antiguo (Ca... 172m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 52000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i22754000005906/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/22754-5906/_13f40b60-46b7-4aa0-bb7f-8920cf9310a6.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T20:52",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i22754000005906/28441434/live_n28441434202612302020419200/alertas/email/lo-18/20261230-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa 160.000 € Casa en Fuente Álamo de Murcia - La P... 248m 2 | 5 hab.",
+  "imagenes": [],
+  "precio": 160000,
+  "terreno_m2": null,
+  "municipio": "fuente álamo",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
