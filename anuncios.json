@@ -8520,5 +8520,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T05:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cehegin/calefaccion/191634341/d",
+  "resumen": "90.000 € casa-chalet , Cehegín 5 habs · 553 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 90000,
+  "terreno_m2": null,
+  "municipio": "cehegín",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
