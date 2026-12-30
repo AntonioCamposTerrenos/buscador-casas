@@ -8559,5 +8559,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T11:47",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/terraza-trastero/191756012/d",
+  "resumen": "NOVEDAD 60.000 € finca rústica , Mazarrón 1 hab · 62 m² Ver anuncio",
+  "imagenes": [],
+  "precio": 60000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
