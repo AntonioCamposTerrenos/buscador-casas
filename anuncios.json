@@ -8546,5 +8546,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T09:03",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/parking-jardin-patio-no-amueblado/190185451/d",
+  "resumen": "BAJADA DE PRECIO -15% 84.000 € 99.000 € finca rústica · Lugar los Gallos 12, Cartagena 2 habs · 114 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 84000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
