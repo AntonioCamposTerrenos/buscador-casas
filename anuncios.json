@@ -9076,5 +9076,33 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T18:57",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113385190/",
+  "resumen": "Hola, Antonio Campos Terrenos, 1 anuncio recién publicado con tus criterios. Ver 24 fotos y visita 360 Casa o chalet independiente en Calle San Bartolomé, 7, Los Dolores-Los... 114.000 € 770 €/m² 3 hab.     148 m² ¿Y SI LA CASA QUE LLEVAS TIEMPO BUSCANDO TODAVÍA ESTUVIERA POR CREAR?\r\n\r\nDesde VELA HO",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/e0/4a/61/1503461937.jpg"
+  ],
+  "precio": 114000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-30T18:57",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/parking-jardin-terraza-amueblado/191759525/d",
+  "resumen": "NOVEDAD 159.000 € casa-chalet , Mazarrón 2 habs · 60 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 159000,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
