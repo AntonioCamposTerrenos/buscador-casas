@@ -9898,5 +9898,57 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T14:59",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/totana/totana/191225383/d",
+  "resumen": "BAJADA DE PRECIO -8% 118.015 € 127.716 € casa-chalet , Totana 3 habs · 88 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 118015,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T14:59",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/san-gines/191236520/d",
+  "resumen": "BAJADA DE PRECIO -7% 116.952 € 126.361 € casa-chalet , Cartagena 2 habs · 76 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 116952,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T14:59",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/san-gines/191225721/d",
+  "resumen": "BAJADA DE PRECIO -6% 118.268 € 126.366 € casa-chalet , Cartagena 2 habs · 76 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 118268,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T14:59",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/totana/totana/191236597/d",
+  "resumen": "BAJADA DE PRECIO -5% 112.011 € 118.429 € casa-chalet , Totana 4 habs · 114 m² · 3 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 112011,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
