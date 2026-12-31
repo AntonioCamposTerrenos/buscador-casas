@@ -9844,5 +9844,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T11:51",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/caravaca-de-la-cruz/caravaca-de-la-cruz/191737850/d",
+  "resumen": "19.850 € casa-chalet · centro, Caravaca de la Cruz 2 habs · 35 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 19850,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
