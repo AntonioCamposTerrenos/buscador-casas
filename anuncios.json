@@ -9950,5 +9950,57 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T15:54",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/mazarron-casco-urbano/191380326/d",
+  "resumen": "BAJADA DE PRECIO -6% 146.183 € 155.849 € casa-chalet , Mazarrón 2 habs · 64 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 146183,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T15:54",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/bahia/191279484/d",
+  "resumen": "BAJADA DE PRECIO -8% 168.502 € 182.463 € casa-chalet , Mazarrón 3 habs · 81 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 168502,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T15:54",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/barrio-de-peral-san-felix/191316364/d",
+  "resumen": "BAJADA DE PRECIO -4% 155.414 € 162.725 € casa-chalet , Cartagena 4 habs · 108 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 155414,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T15:54",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/san-gines/191278949/d",
+  "resumen": "BAJADA DE PRECIO -5% 109.833 € 115.788 € casa-chalet , Cartagena 2 habs · 74 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 109833,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
