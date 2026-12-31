@@ -9857,5 +9857,33 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T12:59",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113400098/",
+  "resumen": "Hola, Antonio Campos Terrenos, 1 anuncio recién publicado con tus criterios. Ver 27 fotos Casa o chalet independiente en Pozo Estrecho, Cartagena 153.000 € 1.611 €/m² 3 hab.     95 m² parcela de 200 m² Te presentamos esta luminosa y espaciosa vivienda en PLANTA BAJA, una propiedad con personalidad, ",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/51/a1/c7/1504054575.jpg"
+  ],
+  "precio": 153000,
+  "terreno_m2": 200,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T12:59",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/parking-jardin-terraza-trastero-patio/191763098/d",
+  "resumen": "NOVEDAD 153.000 € casa-chalet , Cartagena 3 habs · 95 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 153000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
