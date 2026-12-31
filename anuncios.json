@@ -9885,5 +9885,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2026-12-31T14:03",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/jardin-patio/191679421/d",
+  "resumen": "145.600 € casa-chalet , Mazarrón 3 habs · 120 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 145600,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
