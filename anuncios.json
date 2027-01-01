@@ -10878,5 +10878,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-01T08:56",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/aire-acondicionado-parking-jardin-terraza-patio-amueblado/188074117/d",
+  "resumen": "BAJADA DE PRECIO -14% 172.500 € 199.900 € casa-chalet , Mazarrón 4 habs · 90 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 172500,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
