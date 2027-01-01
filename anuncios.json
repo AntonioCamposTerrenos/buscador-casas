@@ -10917,5 +10917,44 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-01T14:55",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/no-amueblado/191603024/d",
+  "resumen": "128.000 € casa-chalet · Carretera de Mazarrón, Cartagena 3 habs · 130 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 128000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-01T14:55",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/mazarron-casco-urbano/191767014/d",
+  "resumen": "NOVEDAD 93.547 € casa-chalet , Mazarrón 3 habs · 84 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 93547,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-01T14:55",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/mazarron/mazarron-casco-urbano/191690186/d",
+  "resumen": "OCUPADO ILEGAL. 64.310 € casa-chalet , Mazarrón 2 habs · 145 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 64310,
+  "terreno_m2": null,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
  }
 ]
