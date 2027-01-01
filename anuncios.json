@@ -11471,5 +11471,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-01T23:40",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/los-barreros-cuatro-santos/191769305/d",
+  "resumen": "NOVEDAD 128.000 € casa-chalet · Calle Trece de Septiembre, Cartagena 4 habs · 110 m² · 2 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 128000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
