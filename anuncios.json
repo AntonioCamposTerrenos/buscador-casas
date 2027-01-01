@@ -10891,5 +10891,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-01T12:58",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/amueblado/191629187/d",
+  "resumen": "117.500 € casa-chalet , Cartagena 3 habs · 70 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 117500,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
