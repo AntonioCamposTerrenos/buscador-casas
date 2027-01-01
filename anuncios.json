@@ -10904,5 +10904,18 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-01T14:00",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/totana/totana/191766923/d",
+  "resumen": "NOVEDAD 92.511 € casa-chalet , Totana 2 habs · 66 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 92511,
+  "terreno_m2": null,
+  "municipio": "totana",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
