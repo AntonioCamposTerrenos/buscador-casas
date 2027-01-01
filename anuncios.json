@@ -11445,5 +11445,31 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-01T22:42",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/albujon/191769249/d",
+  "resumen": "NOVEDAD 45.000 € casa-chalet · Pasaje BERNALAS, LAS-DS Albujon, Cartagena 1 hab · 107 m² · 1 baño Ver anuncio",
+  "imagenes": [],
+  "precio": 45000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-01T22:42",
+  "fuente": "Fotocasa | Tu =?iso-8859-1?q?b=FAsqueda?= <enviosfotocasa@fotocasa.es>",
+  "url": "https://www.fotocasa.es/es/comprar/vivienda/cartagena/la-magdalena-molinos-marfagones/191769260/d",
+  "resumen": "NOVEDAD 103.000 € casa-chalet · Carretera A la Guia, Cartagena 6 habs · 161 m² · 4 baños Ver anuncio",
+  "imagenes": [],
+  "precio": 103000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
