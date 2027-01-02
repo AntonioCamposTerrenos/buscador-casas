@@ -11484,5 +11484,275 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/111770945/",
+  "resumen": "Casa o chalet independiente en Calle Santeren, Alhama de Murcia, Alham... 160.000 € 936 €/m² 4 hab.     171 m² Presentamos esta impresionante casa piso en Alhama de Murcia, ideal para quienes buscan co... Ver 34 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/4a/b4/69/1447850656.jpg"
+  ],
+  "precio": 160000,
+  "terreno_m2": null,
+  "municipio": "alhama",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112094923/",
+  "resumen": "Casa o chalet independiente en Mazarrón, Mazarrón 159.000 € 3.058 €/m² 2 hab.     52 m²    parcela de 120 m² Esta encantadora vivienda se encuentra en el popular Mazarrón Country Club. La propiedad c... Ver 25 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/55/e9/a4/1476716300.jpg"
+  ],
+  "precio": 159000,
+  "terreno_m2": 120,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/111309073/",
+  "resumen": "Finca rústica en Mazarrón, Mazarrón 187.900 € 1.305 €/m² 3 hab.     144 m²    parcela de 10.000 m² ¡SOLO EN INMOBILIARIA EL PUERTO!\r\nCASA DE CAMPO CON GRAN TERRENO JUNTO A LAS MINAS DE MAZAR... Ver 38 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/4e/8f/78/1432394936.jpg"
+  ],
+  "precio": 187900,
+  "terreno_m2": 10000,
+  "municipio": "mazarrón",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112429444/",
+  "resumen": "Chalet adosado en Calle Santa Ana, 11, San Pedro del Pinatar, San Pedr... 149.000 € 1.656 €/m² 3 hab.     90 m²    parcela de 80 m² Bungalow bajo de 3 habitaciones un baño con posibilidad de hacer otro baño mas en patio ba... Ver 11 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/be/1c/58/1469685916.jpg"
+  ],
+  "precio": 149000,
+  "terreno_m2": 80,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/108447666/",
+  "resumen": "Finca rústica en Pj Casa Pelao-ds Campo Nubla, Isla Plana-Los Puertos,... 90.000 € 292 €/m² 5 hab.     308 m²    parcela de 2.100 m² FINCA RÚSTICA EN VENTA – CAMPO NUBLAO (TALLANTE, CARTAGENA) \r\n 2100 m² de parcela | 308 m² ... Ver 22 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/ae/cd/82/1345165279.jpg"
+  ],
+  "precio": 90000,
+  "terreno_m2": 2100,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112747734/",
+  "resumen": "Casa o chalet independiente en Albujón, Cartagena 163.000 € 744 €/m² 4 hab.     219 m² Hay viviendas que destacan por sus metros, y otras que destacan por todo lo que puedes hac... Ver 28 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/37/b1/13/1480760030.jpg"
+  ],
+  "precio": 163000,
+  "terreno_m2": null,
+  "municipio": "cartagena",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/110862250/",
+  "resumen": "Finca rústica en Calle María Callardo, 1, Maria 86.500 € 865 €/m² 4 hab.     100 m²    parcela de 30.000 m² Oportunidad finca rustica con casa para reformar con toda la documentacion, situada en la ... Ver 26 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/5c/4e/ba/1421768651.jpg"
+  ],
+  "precio": 86500,
+  "terreno_m2": 30000,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/111976154/",
+  "resumen": "Chalet adosado en Nueva, 5, Maria 155.000 € 714 €/m² 6 hab.     217 m²    parcela de 430 m² Oportunidad cortijo de 430 metros con 2 viviendas de 3 dormitorios y 2 baños cada una.\r\n\r\nLa... Ver 53 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/17/b3/cf/1454583196.jpg"
+  ],
+  "precio": 155000,
+  "terreno_m2": 430,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/105811613/",
+  "resumen": "Casa o chalet independiente en Calle Empedrada, Maria 39.900 € 183 €/m² 1 hab.     218 m²    parcela de 240 m² En Inmobiliaria Ganú ponemos EN EXCLUSIVA ésta vivienda en la zona de María, Almería.\r\n\r\nSe ... Ver 27 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/d3/7a/b9/1263734643.jpg"
+  ],
+  "precio": 39900,
+  "terreno_m2": 240,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/99248771/",
+  "resumen": "Finca rústica en Caravaca de la Cruz 160.000 € 879 €/m² 2 hab.     182 m²    parcela de 16.317 m² Vive tu Sueño, Vive en el Campo!\r\n\r\nHay veces en la vida en que lo queremos todo. ¿Y por qué... Ver 43 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/10/43/ee/1037816195.jpg"
+  ],
+  "precio": 160000,
+  "terreno_m2": 16317,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113046420/",
+  "resumen": "Casa o chalet independiente en Carretera Viejo de Archivel, Caravaca d... 179.000 € 670 €/m² 4 hab.     267 m²    parcela de 267 m² Vivienda unifamiliar independiente de 267 m2 en venta de 4 dormitorios, ubicada en la loca... Ver 49 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/80/b7/78/1491122707.jpg"
+  ],
+  "precio": 179000,
+  "terreno_m2": 267,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113132081/",
+  "resumen": "Chalet adosado en Avenida de Aranjuez, 22, Caravaca de la Cruz 88.000 € 564 €/m² 4 hab.     156 m² Descubre esta encantadora Vivienda Unifamiliar Adosada ubicada en la tranquila localidad d... Ver 32 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/76/40/b1/1502271684.jpg"
+  ],
+  "precio": 88000,
+  "terreno_m2": null,
+  "municipio": "caravaca",
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112954500/",
+  "resumen": "Casa o chalet independiente en Cehegin 185.000 € 1.028 €/m² 4 hab.     180 m²    parcela de 4.500 m² e vende casa/chalet de campo en las inmediaciones de Cehegin,\r\n\r\nFácil acceso junto a carret... Ver 29 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/29/e5/81/1487887508.jpg"
+  ],
+  "precio": 185000,
+  "terreno_m2": 4500,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/110446055/",
+  "resumen": "Chalet pareado en Calle Soledad, Cehegin 10.400 € 102 €/m² 4 hab.     102 m² Vivienda de dos alturas, consta de dos dormitorios, un baño, salón-comedor y cocina, distr... Ver 7 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/cb/52/92/1405277883.jpg"
+  ],
+  "precio": 10400,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/108835515/",
+  "resumen": "Chalet adosado en Calle Céspedes, Cehegin 26.000 € 224 €/m² 4 hab.     116 m²    parcela de 39 m² ¡ Oportunidad para reformar!\r\nVivienda unifamiliar adosada para reforma integral a la venta... Ver 14 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/69/8c/07/1435132183.jpg"
+  ],
+  "precio": 26000,
+  "terreno_m2": 39,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/112909092/",
+  "resumen": "Casa de pueblo en Moratalla 70.000 € 603 €/m² 3 hab.     116 m² Casa con encanto en el casco antiguo de Moratalla, con vistas a la iglesia, el castillo y ... Ver 26 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/2c/c9/d5/1496902889.jpg"
+  ],
+  "precio": 70000,
+  "terreno_m2": null,
+  "municipio": "moratalla",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/110447957/",
+  "resumen": "Casa o chalet en Caserio Molino del Puer, Moratalla 4.300 € 49 €/m² 3 hab.     88 m² Vivienda situada en en la localidad de Moratalla, en la provincia de Murcia. La vivienda t... Ver 5 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/f7/e0/5b/1405301690.jpg"
+  ],
+  "precio": 4300,
+  "terreno_m2": null,
+  "municipio": "moratalla",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T03:53",
+  "fuente": "idealista <noresponder@idealista.com>",
+  "url": "https://www.idealista.com/inmueble/113191629/",
+  "resumen": "Casa o chalet independiente en Moratalla 100.000 € 467 €/m² 4 hab.     214 m² Hay casas que simplemente se habitan y otras que se sienten desde el primer instante. Casa... Ver 20 fotos",
+  "imagenes": [
+   "https://img4.idealista.com/blur/500_375_mq/0/id.pro.es.image.master/3a/24/84/1496237545.jpg"
+  ],
+  "precio": 100000,
+  "terreno_m2": null,
+  "municipio": "moratalla",
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
  }
 ]
