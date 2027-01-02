@@ -11884,5 +11884,494 @@
   "piscina": false,
   "cumple": true,
   "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i60102000011666/28441443/live_n28441443202701011910564070/alertas/email/lo-14/20270101-n_modprecio_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/60102-11666/_95d5ec42-6887-4007-bc60-84f750d0e256.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i60102000011666/28441443/live_n28441443202701011910564070/alertas/email/lo-14/20270101-n_modprecio_gmail-com_titulo.htm",
+  "resumen": "61.878 € Chalet en Yecla Chalet  66 m  4 hab. en Yecla  Ocupado 66m 2 | 4 hab. El inmueble se encuentra actualmente ocupado. La venta es sin posesión y no s...",
+  "imagenes": [],
+  "precio": 61878,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i60102000011666/28441443/live_n28441443202701011910564070/alertas/email/lo-14/20270101-n_modprecio_gmail-com_titulo.htm&utm_term=favorito_alerta",
+  "resumen": "",
+  "imagenes": [],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/p9983004587500/28441443/live_n28441443202701011910564070/alertas/email/lo-17/20270101-n_ondestacada_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/9983-4587500/_b40ddfba-3bc6-4f07-b5c0-60e3550fd2d3.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/p9983004587500/28441443/live_n28441443202701011910564070/alertas/email/lo-17/20270101-n_ondestacada_gmail-com_titulo.htm",
+  "resumen": "Te recomendamos Obra nueva desde 322.875 € Murcia Carril Isidros, 2 Descubra Residencial Coral, una promoción de obra nueva premium en el corazón de La Flota, una de las zonas más demandadas y consolidadas...",
+  "imagenes": [],
+  "precio": 322875,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i45327000003833/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/45327-3833/_e0360217-0d32-4f18-895e-2824dbb29783.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i45327000003833/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa adosada 56.500 € Casa adosada en Yecla 115m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 56500,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37793000005398/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/37793-5398/_da63b96d-916f-4bb2-9103-4e39332cf07d.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37793000005398/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Apartamento 111.000 € Apartamento en Yecla 65m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 111000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i46921000000943/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/46921-943/_bd6550d0-361c-450a-a29e-c9c172b4bca0.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i46921000000943/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa 83.400 € Casa en Yecla 237m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 83400,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i54847000000124/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/54847-124/_b945b44b-94d2-44c0-844a-1a7ad9a700f3.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i54847000000124/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Ático 159.000 € Ático en Yecla 110m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 159000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i28976000019682/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/28976-19682/_9695a11e-6360-4a2e-89bf-45531f1fb8ce.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i28976000019682/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 61.000 € Piso en Yecla 128m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 61000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49514000001894/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/49514-1894/_8384e58f-b220-4e7c-99da-9b8336aaf1a5.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49514000001894/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Casa 29.000 € Casa en Yecla 120m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 29000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i45327000003956/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/45327-3956/_797344a1-ffe9-40ae-81e6-7b97bd50e4cb.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i45327000003956/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Apartamento 145.000 € Apartamento en Yecla 100m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 145000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i29400000000388/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/29400-388/_663c7726-a463-47fb-842c-7b8ef392da25.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i29400000000388/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 109.000 € Piso en Yecla 77m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 109000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37637000035961/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/37637-35961/_522a9525-5367-4649-95c7-0325b24c4d62.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37637000035961/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 106.000 € Piso en Yecla 103m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 106000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49514000001454/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/49514-1454/_4669ad54-5b0a-4c60-a3bb-c440424d03eb.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49514000001454/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Masía 99.990 € Masía en Yecla 360m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 99990,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37793000004447/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/37793-4447/_39fd39b8-f78e-4ad8-9a74-f0b0f0827659.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i37793000004447/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Apartamento 106.000 € Apartamento en Yecla 96m 2 | 4 hab.",
+  "imagenes": [],
+  "precio": 106000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i54847000000173/28441443/live_n28441443202701011910564070/alertas/email/lo-16/20270101-n_precio_relajado_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/54847-173/_3830c515-0dfb-4488-ab7a-5480d9441486.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i54847000000173/28441443/live_n28441443202701011910564070/alertas/email/lo-16/20270101-n_precio_relajado_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Por solo 10% más 199.000 € Chalet en Yecla 175m 2 | 5 hab.",
+  "imagenes": [],
+  "precio": 199000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "precio superior al máximo"
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i28976000017880/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/28976-17880/_3252abd1-a385-42d6-adf5-987e46abb6e4.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i28976000017880/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 65.000 € Piso en Yecla 109m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 65000,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49514000001811/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/49514-1811/_2a496037-f5fe-4e26-98c3-f28c245cc9e2.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i49514000001811/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Masía 139.990 € Masía en Yecla 386m 2 | 7 hab.",
+  "imagenes": [],
+  "precio": 139990,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52592000004916/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_img.htm",
+  "resumen": "",
+  "imagenes": [
+   "https://images.habimg.com/imgh/52592-4916/_1f0f45e6-a62f-4291-afdf-7bd486d4fde7.jpg"
+  ],
+  "precio": null,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": true,
+  "motivo_descarte": null
+ },
+ {
+  "fecha": "2027-01-02T08:50",
+  "fuente": "Alertas de habitaclia <alertas@email.habitaclia.com>",
+  "url": "https://www.habitaclia.com/i52592000004916/28441443/live_n28441443202701011910564070/alertas/email/lo-18/20270101-n_adyacencia_gmail-com_titulo.htm",
+  "resumen": "Piso 113.015 € Piso en Yecla 167m 2 | 3 hab.",
+  "imagenes": [],
+  "precio": 113015,
+  "terreno_m2": null,
+  "municipio": null,
+  "piscina": false,
+  "cumple": false,
+  "motivo_descarte": "palabra excluida"
  }
 ]
